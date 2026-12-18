@@ -1,0 +1,81 @@
+{
+  "project": "PixelVerse",
+  "version": "1.0.0",
+  "profile": {
+    "username": "Jack23-FD",
+    "displayName": "JAWAHAR",
+    "avatarPath": "profile/avatar.jpg",
+    "avatarFallbackPath": "profile/Avathar.jpg"
+  },
+  "engine": {
+    "avatarGrid": {
+      "rows": 160,
+      "cols": 160,
+      "shadeCount": 7,
+      "alphaThreshold": 24
+    },
+    "typography": {
+      "glyphWidth": 5,
+      "glyphHeight": 7,
+      "letterSpacing": 1,
+      "lineSpacing": 2,
+      "pixelSize": 6,
+      "pixelGap": 1
+    },
+    "animation": {
+      "defaultDurationMs": 900,
+      "defaultDelayStepMs": 22,
+      "cycleDurationSec": 8,
+      "holdRatio": 0.45,
+      "clearRatio": 0.15
+    }
+  },
+  "themes": {
+    "dark": {
+      "name": "dark",
+      "background": "#0d1117",
+      "surface": "#161b22",
+      "surfaceElevated": "#1f2630",
+      "border": "#30363d",
+      "textPrimary": "#f0f6fc",
+      "textSecondary": "#8b949e",
+      "accent": "#f85149",
+      "emptyPixel": "#1b222c",
+      "gridLine": "#21262d",
+      "accentShades": [
+        "#3b1219",
+        "#5c1a22",
+        "#87232c",
+        "#b62324",
+        "#da3633",
+        "#f85149",
+        "#ff7b72"
+      ]
+    },
+    "light": {
+      "name": "light",
+      "background": "#ffffff",
+      "surface": "#f6f8fa",
+      "surfaceElevated": "#eaeef2",
+      "border": "#d0d7de",
+      "textPrimary": "#1f2328",
+      "textSecondary": "#656d76",
+      "accent": "#cf222e",
+      "emptyPixel": "#ebedf0",
+      "gridLine": "#d8dee4",
+      "accentShades": [
+        "#ffebe9",
+        "#ffcecb",
+        "#ffaba8",
+        "#ff8182",
+        "#fa4549",
+        "#cf222e",
+        "#a40e26"
+      ]
+    }
+  },
+  "preview": {
+    "host": "127.0.0.1",
+    "port": 4173
+  }
+}

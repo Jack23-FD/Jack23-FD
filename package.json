@@ -1,0 +1,20 @@
+{
+  "name": "pixelverse-profile",
+  "version": "1.0.0",
+  "description": "PixelVerse — Animated SVG GitHub profile generator",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node profile/render/build.mjs",
+    "preview": "node profile/render/preview.mjs",
+    "validate": "node profile/render/validate.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

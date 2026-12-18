@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixelVerse — Engine Preview</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-alt: #1f2630;
+      --border: #30363d;
+      --text-primary: #f0f6fc;
+      --text-secondary: #8b949e;
+      --accent: #f85149;
+      --pass-bg: #12261e;
+      --pass-border: #238636;
+      --pass-text: #3fb950;
+      --fail-bg: #2c1518;
+      --fail-border: #da3633;
+      --fail-text: #f85149;
+      --radius: 12px;
+      --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    html[data-theme="light"] {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --surface-alt: #eaeef2;
+      --border: #d0d7de;
+      --text-primary: #1f2328;
+      --text-secondary: #656d76;
+      --accent: #cf222e;
+      --pass-bg: #dafbe1;
+      --pass-border: #2da44e;
+      --pass-text: #1a7f37;
+      --fail-bg: #ffebe9;
+      --fail-border: #cf222e;
+      --fail-text: #cf222e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .title-group h1 {
+      margin: 0;
+      font-size: 1.375rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .title-group p {
+      margin: 4px 0 0;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-primary);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-alt);
+      border-color: var(--accent);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      background: var(--accent);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      border: 1px solid var(--border);
+    }
+
+    .badge-pass {
+      background: var(--pass-bg);
+      border-color: var(--pass-border);
+      color: var(--pass-text);
+    }
+
+    .badge-fail {
+      background: var(--fail-bg);
+      border-color: var(--fail-border);
+      color: var(--fail-text);
+    }
+
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      overflow: hidden;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .svg-frame {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .svg-frame object,
+    .svg-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .validation-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .validation-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .validation-header h2 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .check-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 10px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+    }
+
+    .check-name {
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .check-detail {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="title-group">
+        <h1>PixelVerse — Phase 1 &amp; 2 Engine Preview</h1>
+        <p>SVG pixel grid, 40x40 portrait quantization, 5x7 typography, and pure CSS animation suite</p>
+      </div>
+      <div class="controls">
+        <button id="theme-toggle" class="btn" type="button">Switch to Light UI</button>
+        <button id="replay-btn" class="btn" type="button">Replay Animations</button>
+        <button id="rebuild-btn" class="btn btn-primary" type="button">Rebuild &amp; Validate</button>
+      </div>
+    </header>
+
+    <section class="grid-cards" aria-label="Generated Theme Cards">
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Dark Theme — engine-test.svg</h2>
+          <span class="badge">Dark</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-dark" type="image/svg+xml" data="/cards/dark/engine-test.svg" aria-label="Dark theme engine test"></object>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Light Theme — engine-test.svg</h2>
+          <span class="badge">Light</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-light" type="image/svg+xml" data="/cards/light/engine-test.svg" aria-label="Light theme engine test"></object>
+        </div>
+      </article>
+    </section>
+
+    <section class="validation-panel" aria-label="Validation Status">
+      <div class="validation-header">
+        <h2>Validation Status</h2>
+        <span id="overall-badge" class="badge">Checking</span>
+      </div>
+      <ul id="check-list" class="check-list"></ul>
+    </section>
+  </main>
+
+  <script>
+    const htmlEl = document.documentElement;
+    const themeBtn = document.getElementById('theme-toggle');
+    const replayBtn = document.getElementById('replay-btn');
+    const rebuildBtn = document.getElementById('rebuild-btn');
+    const overallBadge = document.getElementById('overall-badge');
+    const checkList = document.getElementById('check-list');
+
+    function setUiTheme(theme) {
+      htmlEl.setAttribute('data-theme', theme);
+      themeBtn.textContent = theme === 'dark' ? 'Switch to Light UI' : 'Switch to Dark UI';
+    }
+
+    themeBtn.addEventListener('click', () => {
+      const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      setUiTheme(next);
+    });
+
+    function reloadSvgs() {
+      const ts = Date.now();
+      document.getElementById('svg-dark').data = `/cards/dark/engine-test.svg?t=${ts}`;
+      document.getElementById('svg-light').data = `/cards/light/engine-test.svg?t=${ts}`;
+    }
+
+    replayBtn.addEventListener('click', reloadSvgs);
+
+    async function loadValidation() {
+      const res = await fetch('/api/validate');
+      const report = await res.json();
+      overallBadge.textContent = report.passed ? 'All Checks Passed' : 'Validation Failed';
+      overallBadge.className = `badge ${report.passed ? 'badge-pass' : 'badge-fail'}`;
+
+      checkList.innerHTML = '';
+      for (const c of report.checks) {
+        const li = document.createElement('li');
+        li.className = 'check-item';
+        li.innerHTML = `
+          <div>
+            <div class="check-name"></div>
+            <div class="check-detail"></div>
+          </div>
+          <span class="badge ${c.passed ? 'badge-pass' : 'badge-fail'}">${c.passed ? 'PASS' : 'FAIL'}</span>
+        `;
+        li.querySelector('.check-name').textContent = c.name;
+        li.querySelector('.check-detail').textContent = c.detail;
+        checkList.appendChild(li);
+      }
+    }
+
+    rebuildBtn.addEventListener('click', async () => {
+      rebuildBtn.disabled = true;
+      rebuildBtn.textContent = 'Building...';
+      try {
+        await fetch('/api/rebuild', { method: 'POST' });
+        reloadSvgs();
+        await loadValidation();
+      } finally {
+        rebuildBtn.disabled = false;
+        rebuildBtn.textContent = 'Rebuild & Validate';
+      }
+    });
+
+    loadValidation();
+  </script>
+</body>
+</html>
