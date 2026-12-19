@@ -4,13 +4,75 @@
   "profile": {
     "username": "Jack23-FD",
     "displayName": "JAWAHAR",
+    "role": "Software Developer Engineer",
+    "location": "Coimbatore, India",
+    "tagline": "Building scalable applications, one pixel at a time.",
     "avatarPath": "profile/avatar.jpg",
     "avatarFallbackPath": "profile/Avathar.jpg"
+  },
+  "github": {
+    "username": "Jack23-FD",
+    "contributionYear": "rolling",
+    "repositoryLimit": 100,
+    "repositoryPageSize": 50,
+    "languageDisplayLimit": 8,
+    "timeoutMs": 15000,
+    "cachePath": "profile/data/github.json",
+    "includeForks": false
+  },
+  "about": {
+    "terminalPrompt": "jawahar@pixelverse:~$ git log --graph --oneline",
+    "terminalStatus": "MAIN ACTIVE",
+    "description": "Building scalable web and mobile applications with Java, Spring Boot, Next.js and modern technologies.",
+    "milestones": [
+      {
+        "id": "enterprise-web",
+        "message": "Currently working on enterprise web application development",
+        "date": "Current",
+        "category": "WORK",
+        "branch": "main",
+        "description": "Enterprise web systems and scalable architecture"
+      },
+      {
+        "id": "app-security",
+        "message": "Exploring application security and API security",
+        "date": "Ongoing",
+        "category": "SECURITY",
+        "branch": "main",
+        "description": "Secure API design and application hardening"
+      },
+      {
+        "id": "java-spring",
+        "message": "Building applications using Java and Spring Boot",
+        "date": "Active",
+        "category": "BACKEND",
+        "branch": "main",
+        "description": "Backend services and RESTful APIs"
+      },
+      {
+        "id": "react-nextjs",
+        "message": "Developing modern interfaces with React and Next.js",
+        "date": "Active",
+        "category": "FRONTEND",
+        "branch": "main",
+        "description": "Responsive web interfaces and frontend architecture"
+      },
+      {
+        "id": "flutter-mobile",
+        "message": "Exploring Flutter mobile application development",
+        "date": "Exploring",
+        "category": "MOBILE",
+        "branch": "main",
+        "description": "Cross-platform mobile experiences"
+      }
+    ]
   },
   "engine": {
     "avatarGrid": {
       "rows": 160,
       "cols": 160,
+      "headerRows": 160,
+      "headerCols": 160,
       "shadeCount": 7,
       "alphaThreshold": 24
     },
@@ -33,44 +95,44 @@
   "themes": {
     "dark": {
       "name": "dark",
-      "background": "#0d1117",
-      "surface": "#161b22",
-      "surfaceElevated": "#1f2630",
-      "border": "#30363d",
-      "textPrimary": "#f0f6fc",
-      "textSecondary": "#8b949e",
-      "accent": "#f85149",
-      "emptyPixel": "#1b222c",
-      "gridLine": "#21262d",
+      "background": "#140A0B",
+      "surface": "#1B1011",
+      "surfaceElevated": "#291518",
+      "border": "#3F1E22",
+      "textPrimary": "#FBF3EC",
+      "textSecondary": "#A98F8B",
+      "accent": "#E1141A",
+      "emptyPixel": "#241214",
+      "gridLine": "#2B1518",
       "accentShades": [
-        "#3b1219",
-        "#5c1a22",
-        "#87232c",
-        "#b62324",
-        "#da3633",
-        "#f85149",
-        "#ff7b72"
+        "#381014",
+        "#58141A",
+        "#7D1820",
+        "#A61820",
+        "#CA161C",
+        "#E1141A",
+        "#FF5A5F"
       ]
     },
     "light": {
       "name": "light",
-      "background": "#ffffff",
-      "surface": "#f6f8fa",
-      "surfaceElevated": "#eaeef2",
-      "border": "#d0d7de",
-      "textPrimary": "#1f2328",
-      "textSecondary": "#656d76",
-      "accent": "#cf222e",
-      "emptyPixel": "#ebedf0",
-      "gridLine": "#d8dee4",
+      "background": "#FBF3EC",
+      "surface": "#FFFFFF",
+      "surfaceElevated": "#EADAD0",
+      "border": "#DEC7BD",
+      "textPrimary": "#1E0B0C",
+      "textSecondary": "#7A5E5A",
+      "accent": "#E1141A",
+      "emptyPixel": "#EFE2D7",
+      "gridLine": "#E5D3C7",
       "accentShades": [
-        "#ffebe9",
-        "#ffcecb",
-        "#ffaba8",
-        "#ff8182",
-        "#fa4549",
-        "#cf222e",
-        "#a40e26"
+        "#F9D7D2",
+        "#F3B2AB",
+        "#EC857E",
+        "#E65450",
+        "#E1141A",
+        "#B01016",
+        "#6E0C12"
       ]
     }
   },

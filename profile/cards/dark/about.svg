@@ -1,0 +1,636 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="pixelverse-about-dark" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="pixelverse-about-dark-title pixelverse-about-dark-desc">
+  <title id="pixelverse-about-dark-title">JAWAHAR — Developer About &amp; Git History (dark theme)</title>
+  <desc id="pixelverse-about-dark-desc">Terminal-style Git history showing developer milestones for Jack23-FD.</desc>
+  <style>
+.pv-abt-dark-particles-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-particles-kf 17000ms cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+}
+@keyframes pv-abt-dark-particles-kf {
+  0% { opacity: 0; transform: scale(0.35); }
+  14% { opacity: 1; transform: scale(1); }
+  75% { opacity: 1; transform: scale(1); }
+  88% { opacity: 0; transform: scale(0.45); }
+  100% { opacity: 0; transform: scale(0.35); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-particles-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-branch-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-branch-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-branch-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-branch-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-wave-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-wave-kf 2400ms ease-in-out infinite;
+}
+@keyframes pv-abt-dark-wave-kf {
+  0%, 100% { opacity: 0.45; transform: translateY(0px) scale(0.92); }
+  50% { opacity: 1; transform: translateY(-2px) scale(1.06); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-wave-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-mk-0-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-mk-0-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-mk-0-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-mk-0-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-cn-0-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-cn-0-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-cn-0-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-cn-0-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-row-0 {
+  opacity: 1;
+  animation: pv-abt-dark-row-0-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-abt-dark-row-0-kf {
+  0%, 6% { opacity: 0; transform: translateX(-8px); }
+  13%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-row-0 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-abt-dark-mk-1-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-mk-1-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-mk-1-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-mk-1-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-cn-1-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-cn-1-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-cn-1-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-cn-1-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-row-1 {
+  opacity: 1;
+  animation: pv-abt-dark-row-1-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-abt-dark-row-1-kf {
+  0%, 8% { opacity: 0; transform: translateX(-8px); }
+  15%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-row-1 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-abt-dark-mk-2-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-mk-2-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-mk-2-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-mk-2-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-cn-2-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-cn-2-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-cn-2-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-cn-2-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-row-2 {
+  opacity: 1;
+  animation: pv-abt-dark-row-2-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-abt-dark-row-2-kf {
+  0%, 11% { opacity: 0; transform: translateX(-8px); }
+  18%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-row-2 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-abt-dark-mk-3-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-mk-3-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-mk-3-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-mk-3-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-cn-3-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-cn-3-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-cn-3-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-cn-3-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-row-3 {
+  opacity: 1;
+  animation: pv-abt-dark-row-3-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-abt-dark-row-3-kf {
+  0%, 13% { opacity: 0; transform: translateX(-8px); }
+  20%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-row-3 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-abt-dark-mk-4-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-mk-4-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-mk-4-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-mk-4-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-cn-4-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-abt-dark-cn-4-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-abt-dark-cn-4-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-cn-4-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-abt-dark-row-4 {
+  opacity: 1;
+  animation: pv-abt-dark-row-4-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-abt-dark-row-4-kf {
+  0%, 16% { opacity: 0; transform: translateX(-8px); }
+  23%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-row-4 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-abt-dark-head-glow {
+  animation: pv-abt-dark-head-glow-kf 2400ms ease-in-out infinite;
+}
+@keyframes pv-abt-dark-head-glow-kf {
+  0%, 100% { opacity: 0.88; }
+  50% { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-abt-dark-head-glow { animation: none !important; opacity: 1 !important; }
+}
+  </style>
+  <defs>
+<filter id="pv-abt-dark-glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="2.0" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+<rect x="0.5" y="0.5" width="1279" height="419" rx="16" fill="#140A0B" stroke="#3F1E22" stroke-width="1" />
+<rect x="1" y="1" width="1278" height="56" rx="15" fill="#1B1011" />
+<rect x="1" y="56" width="1278" height="1" fill="#3F1E22" />
+<text x="34" y="39" fill="#FBF3EC" font-size="15" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">jawahar@pixelverse:~$ git log --graph --oneline</text>
+<g class="pv-badge">
+  <rect x="1132" y="22" width="99" height="24" rx="6" fill="#291518" stroke="#3F1E22" stroke-width="1" />
+  <text x="1181.5" y="38" fill="#E1141A" font-size="11" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="middle">MAIN ACTIVE</text>
+</g>
+<text x="34" y="88" fill="#A98F8B" font-size="13.5" font-weight="500" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">Building scalable web and mobile applications with Java, Spring Boot, Next.js and modern technologies.</text>
+<rect x="34" y="106" width="1212" height="1" fill="#3F1E22" fill-opacity="0.6" />
+<g id="dark-about-particles" class="pixel-grid">
+  <rect x="670" y="112" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 67ms;" />
+  <rect x="748" y="112" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 107ms;" />
+  <rect x="826" y="112" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 147ms;" />
+  <rect x="852" y="112" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 161ms;" />
+  <rect x="982" y="112" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 228ms;" />
+  <rect x="1112" y="112" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 295ms;" />
+  <rect x="696" y="138" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 84ms;" />
+  <rect x="774" y="138" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 124ms;" />
+  <rect x="878" y="138" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 178ms;" />
+  <rect x="904" y="138" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 191ms;" />
+  <rect x="1008" y="138" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 245ms;" />
+  <rect x="1060" y="138" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 271ms;" />
+  <rect x="644" y="164" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 60ms;" />
+  <rect x="800" y="164" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 141ms;" />
+  <rect x="982" y="164" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 235ms;" />
+  <rect x="1112" y="164" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 302ms;" />
+  <rect x="1242" y="164" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 369ms;" />
+  <rect x="1034" y="190" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 265ms;" />
+  <rect x="1060" y="190" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 278ms;" />
+  <rect x="1086" y="190" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 291ms;" />
+  <rect x="1164" y="190" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 332ms;" />
+  <rect x="1164" y="216" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 335ms;" />
+  <rect x="1216" y="216" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 362ms;" />
+  <rect x="670" y="242" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 84ms;" />
+  <rect x="722" y="242" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 111ms;" />
+  <rect x="852" y="242" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 178ms;" />
+  <rect x="878" y="242" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 191ms;" />
+  <rect x="1060" y="242" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 285ms;" />
+  <rect x="1138" y="242" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 325ms;" />
+  <rect x="1164" y="242" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 338ms;" />
+  <rect x="618" y="268" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 60ms;" />
+  <rect x="670" y="268" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 87ms;" />
+  <rect x="878" y="268" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 194ms;" />
+  <rect x="748" y="294" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 131ms;" />
+  <rect x="982" y="294" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 251ms;" />
+  <rect x="1008" y="294" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 265ms;" />
+  <rect x="1086" y="294" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 305ms;" />
+  <rect x="618" y="320" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 67ms;" />
+  <rect x="748" y="320" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 134ms;" />
+  <rect x="904" y="320" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 214ms;" />
+  <rect x="956" y="320" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 241ms;" />
+  <rect x="1164" y="320" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 348ms;" />
+  <rect x="540" y="346" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 30ms;" />
+  <rect x="592" y="346" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 57ms;" />
+  <rect x="644" y="346" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 84ms;" />
+  <rect x="878" y="346" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.55" class="pv-abt-dark-particles-px" style="animation-delay: 204ms;" />
+  <rect x="1086" y="346" width="10" height="10" rx="2" fill="#241214" fill-opacity="0.3" class="pv-abt-dark-particles-px" style="animation-delay: 312ms;" />
+</g>
+<g filter="url(#pv-abt-dark-glow)">
+<g id="dark-about-branch" class="pixel-grid">
+  <rect x="56" y="132" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 250ms;" />
+  <rect x="56" y="138" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 271ms;" />
+  <rect x="56" y="144" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 291ms;" />
+  <rect x="56" y="150" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 312ms;" />
+  <rect x="56" y="156" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 332ms;" />
+  <rect x="56" y="162" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 353ms;" />
+  <rect x="56" y="168" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 373ms;" />
+  <rect x="56" y="174" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 394ms;" />
+  <rect x="56" y="180" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 414ms;" />
+  <rect x="56" y="186" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 435ms;" />
+  <rect x="56" y="192" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 455ms;" />
+  <rect x="56" y="198" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 476ms;" />
+  <rect x="56" y="204" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 496ms;" />
+  <rect x="56" y="210" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 517ms;" />
+  <rect x="56" y="216" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 537ms;" />
+  <rect x="56" y="222" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 558ms;" />
+  <rect x="56" y="228" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 578ms;" />
+  <rect x="56" y="234" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 599ms;" />
+  <rect x="56" y="240" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 619ms;" />
+  <rect x="56" y="246" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 640ms;" />
+  <rect x="56" y="252" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 660ms;" />
+  <rect x="56" y="258" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 681ms;" />
+  <rect x="56" y="264" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 701ms;" />
+  <rect x="56" y="270" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 722ms;" />
+  <rect x="56" y="276" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 742ms;" />
+  <rect x="56" y="282" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 763ms;" />
+  <rect x="56" y="288" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 783ms;" />
+  <rect x="56" y="294" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 804ms;" />
+  <rect x="56" y="300" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 824ms;" />
+  <rect x="56" y="306" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 845ms;" />
+  <rect x="56" y="312" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 865ms;" />
+  <rect x="56" y="318" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 886ms;" />
+  <rect x="56" y="324" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 906ms;" />
+  <rect x="56" y="330" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 927ms;" />
+  <rect x="56" y="336" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 947ms;" />
+  <rect x="56" y="342" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 968ms;" />
+  <rect x="56" y="348" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 988ms;" />
+  <rect x="56" y="354" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 1009ms;" />
+  <rect x="56" y="360" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.95" class="pv-abt-dark-branch-px" style="animation-delay: 1029ms;" />
+  <rect x="56" y="366" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.72" class="pv-abt-dark-branch-px" style="animation-delay: 1050ms;" />
+</g>
+<g id="dark-about-wave" class="pixel-grid">
+  <rect x="56" y="132" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 600ms;" />
+  <rect x="56" y="138" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 633ms;" />
+  <rect x="56" y="144" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 666ms;" />
+  <rect x="56" y="150" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 698ms;" />
+  <rect x="56" y="156" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 731ms;" />
+  <rect x="56" y="162" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 764ms;" />
+  <rect x="56" y="168" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 797ms;" />
+  <rect x="56" y="174" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 830ms;" />
+  <rect x="56" y="180" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 863ms;" />
+  <rect x="56" y="186" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 895ms;" />
+  <rect x="56" y="192" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 928ms;" />
+  <rect x="56" y="198" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 961ms;" />
+  <rect x="56" y="204" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 994ms;" />
+  <rect x="56" y="210" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1027ms;" />
+  <rect x="56" y="216" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1059ms;" />
+  <rect x="56" y="222" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1092ms;" />
+  <rect x="56" y="228" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1125ms;" />
+  <rect x="56" y="234" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1158ms;" />
+  <rect x="56" y="240" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1191ms;" />
+  <rect x="56" y="246" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1224ms;" />
+  <rect x="56" y="252" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1256ms;" />
+  <rect x="56" y="258" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1289ms;" />
+  <rect x="56" y="264" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1322ms;" />
+  <rect x="56" y="270" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1355ms;" />
+  <rect x="56" y="276" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1388ms;" />
+  <rect x="56" y="282" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1421ms;" />
+  <rect x="56" y="288" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1453ms;" />
+  <rect x="56" y="294" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1486ms;" />
+  <rect x="56" y="300" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1519ms;" />
+  <rect x="56" y="306" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1552ms;" />
+  <rect x="56" y="312" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1585ms;" />
+  <rect x="56" y="318" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1617ms;" />
+  <rect x="56" y="324" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1650ms;" />
+  <rect x="56" y="330" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1683ms;" />
+  <rect x="56" y="336" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1716ms;" />
+  <rect x="56" y="342" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1749ms;" />
+  <rect x="56" y="348" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1782ms;" />
+  <rect x="56" y="354" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1814ms;" />
+  <rect x="56" y="360" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1847ms;" />
+  <rect x="56" y="366" width="4" height="4" rx="1" fill="#E1141A" fill-opacity="0.45" class="pv-abt-dark-wave-px" style="animation-delay: 1880ms;" />
+</g>
+</g>
+<g filter="url(#pv-abt-dark-glow)">
+<g id="dark-about-marker-0" class="pixel-grid">
+  <rect x="51" y="131" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-0-px" style="animation-delay: 755ms;" />
+  <rect x="56" y="131" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-0-px" style="animation-delay: 724ms;" />
+  <rect x="61" y="131" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-0-px" style="animation-delay: 755ms;" />
+  <rect x="51" y="136" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-0-px" style="animation-delay: 724ms;" />
+  <rect x="56" y="136" width="4" height="4" rx="1" fill="#FFFFFF" class="pv-abt-dark-mk-0-px" style="animation-delay: 650ms;" />
+  <rect x="61" y="136" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-0-px" style="animation-delay: 724ms;" />
+  <rect x="51" y="141" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-0-px" style="animation-delay: 755ms;" />
+  <rect x="56" y="141" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-0-px" style="animation-delay: 724ms;" />
+  <rect x="61" y="141" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-0-px" style="animation-delay: 755ms;" />
+</g>
+</g>
+<g id="dark-about-conn-0" class="pixel-grid">
+  <rect x="70" y="136" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-0-px" style="animation-delay: 730ms;" />
+  <rect x="75" y="136" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-0-px" style="animation-delay: 763ms;" />
+  <rect x="80" y="136" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-0-px" style="animation-delay: 797ms;" />
+  <rect x="85" y="136" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-0-px" style="animation-delay: 830ms;" />
+</g>
+<g class="pv-abt-dark-row-0">
+<rect x="82" y="118" width="1162" height="40" rx="8" fill="#1B1011" fill-opacity="0.92" stroke="#3F1E22" stroke-width="1" />
+<text x="94" y="142" fill="#E1141A" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">5fce1b5</text>
+<g class="pv-abt-dark-head-glow"><g class="pv-badge">
+  <rect x="178" y="126" width="102" height="22" rx="5" fill="#291518" stroke="#E1141A" stroke-width="1" />
+  <text x="229" y="141" fill="#E1141A" font-size="11" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="middle">HEAD -&gt; main</text>
+</g></g>
+<text x="292" y="142" fill="#FBF3EC" font-size="14" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">Currently working on enterprise web application development</text>
+<g class="pv-badge">
+  <rect x="1044" y="126" width="48" height="22" rx="5" fill="#1B1011" stroke="#3F1E22" stroke-width="1" />
+  <text x="1068" y="141" fill="#A98F8B" font-size="10" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="middle">WORK</text>
+</g>
+<text x="1228" y="142" fill="#A98F8B" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">Current</text>
+</g>
+<g filter="url(#pv-abt-dark-glow)">
+<g id="dark-about-marker-1" class="pixel-grid">
+  <rect x="51" y="185" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-1-px" style="animation-delay: 1115ms;" />
+  <rect x="56" y="185" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-1-px" style="animation-delay: 1084ms;" />
+  <rect x="61" y="185" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-1-px" style="animation-delay: 1115ms;" />
+  <rect x="51" y="190" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-1-px" style="animation-delay: 1084ms;" />
+  <rect x="56" y="190" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-1-px" style="animation-delay: 1010ms;" />
+  <rect x="61" y="190" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-1-px" style="animation-delay: 1084ms;" />
+  <rect x="51" y="195" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-1-px" style="animation-delay: 1115ms;" />
+  <rect x="56" y="195" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-1-px" style="animation-delay: 1084ms;" />
+  <rect x="61" y="195" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-1-px" style="animation-delay: 1115ms;" />
+</g>
+</g>
+<g id="dark-about-conn-1" class="pixel-grid">
+  <rect x="70" y="190" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-1-px" style="animation-delay: 1090ms;" />
+  <rect x="75" y="190" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-1-px" style="animation-delay: 1123ms;" />
+  <rect x="80" y="190" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-1-px" style="animation-delay: 1157ms;" />
+  <rect x="85" y="190" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-1-px" style="animation-delay: 1190ms;" />
+</g>
+<g class="pv-abt-dark-row-1">
+<rect x="82" y="172" width="1162" height="40" rx="8" fill="#1B1011" fill-opacity="0.55" stroke="transparent" stroke-width="1" />
+<text x="94" y="196" fill="#E1141A" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">40460a9</text>
+<text x="178" y="196" fill="#FBF3EC" font-size="14" font-weight="500" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">Exploring application security and API security</text>
+<g class="pv-badge">
+  <rect x="1044" y="180" width="70" height="22" rx="5" fill="#1B1011" stroke="#3F1E22" stroke-width="1" />
+  <text x="1079" y="195" fill="#A98F8B" font-size="10" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="middle">SECURITY</text>
+</g>
+<text x="1228" y="196" fill="#A98F8B" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">Ongoing</text>
+</g>
+<g filter="url(#pv-abt-dark-glow)">
+<g id="dark-about-marker-2" class="pixel-grid">
+  <rect x="51" y="239" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-2-px" style="animation-delay: 1475ms;" />
+  <rect x="56" y="239" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-2-px" style="animation-delay: 1444ms;" />
+  <rect x="61" y="239" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-2-px" style="animation-delay: 1475ms;" />
+  <rect x="51" y="244" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-2-px" style="animation-delay: 1444ms;" />
+  <rect x="56" y="244" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-2-px" style="animation-delay: 1370ms;" />
+  <rect x="61" y="244" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-2-px" style="animation-delay: 1444ms;" />
+  <rect x="51" y="249" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-2-px" style="animation-delay: 1475ms;" />
+  <rect x="56" y="249" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-2-px" style="animation-delay: 1444ms;" />
+  <rect x="61" y="249" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-2-px" style="animation-delay: 1475ms;" />
+</g>
+</g>
+<g id="dark-about-conn-2" class="pixel-grid">
+  <rect x="70" y="244" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-2-px" style="animation-delay: 1450ms;" />
+  <rect x="75" y="244" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-2-px" style="animation-delay: 1483ms;" />
+  <rect x="80" y="244" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-2-px" style="animation-delay: 1517ms;" />
+  <rect x="85" y="244" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-2-px" style="animation-delay: 1550ms;" />
+</g>
+<g class="pv-abt-dark-row-2">
+<rect x="82" y="226" width="1162" height="40" rx="8" fill="#1B1011" fill-opacity="0.55" stroke="transparent" stroke-width="1" />
+<text x="94" y="250" fill="#E1141A" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">9c7441a</text>
+<text x="178" y="250" fill="#FBF3EC" font-size="14" font-weight="500" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">Building applications using Java and Spring Boot</text>
+<g class="pv-badge">
+  <rect x="1044" y="234" width="63" height="22" rx="5" fill="#1B1011" stroke="#3F1E22" stroke-width="1" />
+  <text x="1075.5" y="249" fill="#A98F8B" font-size="10" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="middle">BACKEND</text>
+</g>
+<text x="1228" y="250" fill="#A98F8B" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">Active</text>
+</g>
+<g filter="url(#pv-abt-dark-glow)">
+<g id="dark-about-marker-3" class="pixel-grid">
+  <rect x="51" y="293" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-3-px" style="animation-delay: 1835ms;" />
+  <rect x="56" y="293" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-3-px" style="animation-delay: 1804ms;" />
+  <rect x="61" y="293" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-3-px" style="animation-delay: 1835ms;" />
+  <rect x="51" y="298" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-3-px" style="animation-delay: 1804ms;" />
+  <rect x="56" y="298" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-3-px" style="animation-delay: 1730ms;" />
+  <rect x="61" y="298" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-3-px" style="animation-delay: 1804ms;" />
+  <rect x="51" y="303" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-3-px" style="animation-delay: 1835ms;" />
+  <rect x="56" y="303" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-3-px" style="animation-delay: 1804ms;" />
+  <rect x="61" y="303" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-3-px" style="animation-delay: 1835ms;" />
+</g>
+</g>
+<g id="dark-about-conn-3" class="pixel-grid">
+  <rect x="70" y="298" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-3-px" style="animation-delay: 1810ms;" />
+  <rect x="75" y="298" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-3-px" style="animation-delay: 1843ms;" />
+  <rect x="80" y="298" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-3-px" style="animation-delay: 1877ms;" />
+  <rect x="85" y="298" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-3-px" style="animation-delay: 1910ms;" />
+</g>
+<g class="pv-abt-dark-row-3">
+<rect x="82" y="280" width="1162" height="40" rx="8" fill="#1B1011" fill-opacity="0.55" stroke="transparent" stroke-width="1" />
+<text x="94" y="304" fill="#E1141A" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">b070861</text>
+<text x="178" y="304" fill="#FBF3EC" font-size="14" font-weight="500" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">Developing modern interfaces with React and Next.js</text>
+<g class="pv-badge">
+  <rect x="1044" y="288" width="70" height="22" rx="5" fill="#1B1011" stroke="#3F1E22" stroke-width="1" />
+  <text x="1079" y="303" fill="#A98F8B" font-size="10" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="middle">FRONTEND</text>
+</g>
+<text x="1228" y="304" fill="#A98F8B" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">Active</text>
+</g>
+<g filter="url(#pv-abt-dark-glow)">
+<g id="dark-about-marker-4" class="pixel-grid">
+  <rect x="51" y="347" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-4-px" style="animation-delay: 2195ms;" />
+  <rect x="56" y="347" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-4-px" style="animation-delay: 2164ms;" />
+  <rect x="61" y="347" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-4-px" style="animation-delay: 2195ms;" />
+  <rect x="51" y="352" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-4-px" style="animation-delay: 2164ms;" />
+  <rect x="56" y="352" width="4" height="4" rx="1" fill="#E1141A" class="pv-abt-dark-mk-4-px" style="animation-delay: 2090ms;" />
+  <rect x="61" y="352" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-4-px" style="animation-delay: 2164ms;" />
+  <rect x="51" y="357" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-4-px" style="animation-delay: 2195ms;" />
+  <rect x="56" y="357" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-4-px" style="animation-delay: 2164ms;" />
+  <rect x="61" y="357" width="4" height="4" rx="1" fill="#CA161C" class="pv-abt-dark-mk-4-px" style="animation-delay: 2195ms;" />
+</g>
+</g>
+<g id="dark-about-conn-4" class="pixel-grid">
+  <rect x="70" y="352" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-4-px" style="animation-delay: 2170ms;" />
+  <rect x="75" y="352" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-4-px" style="animation-delay: 2203ms;" />
+  <rect x="80" y="352" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-4-px" style="animation-delay: 2237ms;" />
+  <rect x="85" y="352" width="3" height="3" rx="1" fill="#3F1E22" class="pv-abt-dark-cn-4-px" style="animation-delay: 2270ms;" />
+</g>
+<g class="pv-abt-dark-row-4">
+<rect x="82" y="334" width="1162" height="40" rx="8" fill="#1B1011" fill-opacity="0.55" stroke="transparent" stroke-width="1" />
+<text x="94" y="358" fill="#E1141A" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">b5496ab</text>
+<text x="178" y="358" fill="#FBF3EC" font-size="14" font-weight="500" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">Exploring Flutter mobile application development</text>
+<g class="pv-badge">
+  <rect x="1044" y="342" width="57" height="22" rx="5" fill="#1B1011" stroke="#3F1E22" stroke-width="1" />
+  <text x="1072.5" y="357" fill="#A98F8B" font-size="10" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="middle">MOBILE</text>
+</g>
+<text x="1228" y="358" fill="#A98F8B" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">Exploring</text>
+</g>
+</svg>

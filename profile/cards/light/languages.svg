@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="pixelverse-languages-light" width="630" height="420" viewBox="0 0 630 420" role="img" aria-labelledby="pixelverse-languages-light-title pixelverse-languages-light-desc">
+  <title id="pixelverse-languages-light-title">Programming Language Distribution (light theme)</title>
+  <desc id="pixelverse-languages-light-desc">10x10 (100-square) language byte distribution from GitHub repositories.</desc>
+  <style>
+.pv-lg-light-grid-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-lg-light-grid-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+}
+@keyframes pv-lg-light-grid-kf {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-grid-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+.pv-lg-light-leg-0 {
+  opacity: 1;
+  animation: pv-lg-light-leg-0-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-lg-light-leg-0-kf {
+  0%, 10% { opacity: 0; transform: translateX(8px); }
+  18%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-leg-0 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-lg-light-leg-1 {
+  opacity: 1;
+  animation: pv-lg-light-leg-1-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-lg-light-leg-1-kf {
+  0%, 12% { opacity: 0; transform: translateX(8px); }
+  20%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-leg-1 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-lg-light-leg-2 {
+  opacity: 1;
+  animation: pv-lg-light-leg-2-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-lg-light-leg-2-kf {
+  0%, 14% { opacity: 0; transform: translateX(8px); }
+  22%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-leg-2 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-lg-light-leg-3 {
+  opacity: 1;
+  animation: pv-lg-light-leg-3-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-lg-light-leg-3-kf {
+  0%, 16% { opacity: 0; transform: translateX(8px); }
+  24%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-leg-3 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-lg-light-leg-4 {
+  opacity: 1;
+  animation: pv-lg-light-leg-4-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-lg-light-leg-4-kf {
+  0%, 18% { opacity: 0; transform: translateX(8px); }
+  26%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-leg-4 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-lg-light-leg-5 {
+  opacity: 1;
+  animation: pv-lg-light-leg-5-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-lg-light-leg-5-kf {
+  0%, 20% { opacity: 0; transform: translateX(8px); }
+  28%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-leg-5 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-lg-light-leg-6 {
+  opacity: 1;
+  animation: pv-lg-light-leg-6-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-lg-light-leg-6-kf {
+  0%, 22% { opacity: 0; transform: translateX(8px); }
+  30%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-leg-6 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-lg-light-leg-7 {
+  opacity: 1;
+  animation: pv-lg-light-leg-7-kf 14000ms ease-out infinite both;
+}
+@keyframes pv-lg-light-leg-7-kf {
+  0%, 24% { opacity: 0; transform: translateX(8px); }
+  32%, 82% { opacity: 1; transform: translateX(0); }
+  92%, 100% { opacity: 0; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-leg-7 { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+.pv-lg-light-pulse-px {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 1;
+  animation: pv-lg-light-pulse-kf 2400ms ease-in-out infinite;
+}
+@keyframes pv-lg-light-pulse-kf {
+  0%, 100% { opacity: 0.68; transform: scale(0.95); }
+  50% { opacity: 1; transform: scale(1.05); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pv-lg-light-pulse-px {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+  </style>
+<rect x="0.5" y="0.5" width="629" height="419" rx="16" fill="#FBF3EC" stroke="#DEC7BD" stroke-width="1" />
+<rect x="1" y="1" width="628" height="56" rx="15" fill="#FFFFFF" />
+<rect x="1" y="56" width="628" height="1" fill="#DEC7BD" />
+<text x="24" y="36" fill="#1E0B0C" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">LANGUAGE DISTRIBUTION (BYTE SHARE)</text>
+<g class="pv-badge">
+  <rect x="482" y="22" width="88" height="22" rx="6" fill="#EADAD0" stroke="#DEC7BD" stroke-width="1" />
+  <text x="526" y="37" fill="#E1141A" font-size="10" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="middle">100 SQUARES</text>
+</g>
+<rect x="24" y="82" width="276" height="276" rx="10" fill="#FFFFFF" stroke="#DEC7BD" stroke-width="1" />
+<g id="light-languages-grid" class="pixel-grid">
+  <rect x="34" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 180ms;" />
+  <rect x="60" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 217ms;" />
+  <rect x="86" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 255ms;" />
+  <rect x="112" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 292ms;" />
+  <rect x="138" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 329ms;" />
+  <rect x="164" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 367ms;" />
+  <rect x="190" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 404ms;" />
+  <rect x="216" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 441ms;" />
+  <rect x="242" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 479ms;" />
+  <rect x="268" y="92" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 516ms;" />
+  <rect x="34" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 189ms;" />
+  <rect x="60" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 227ms;" />
+  <rect x="86" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 264ms;" />
+  <rect x="112" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 301ms;" />
+  <rect x="138" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 339ms;" />
+  <rect x="164" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 376ms;" />
+  <rect x="190" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 413ms;" />
+  <rect x="216" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 451ms;" />
+  <rect x="242" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 488ms;" />
+  <rect x="268" y="118" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 525ms;" />
+  <rect x="34" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 199ms;" />
+  <rect x="60" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 236ms;" />
+  <rect x="86" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 273ms;" />
+  <rect x="112" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 311ms;" />
+  <rect x="138" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 348ms;" />
+  <rect x="164" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 385ms;" />
+  <rect x="190" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 423ms;" />
+  <rect x="216" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 460ms;" />
+  <rect x="242" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 497ms;" />
+  <rect x="268" y="144" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 535ms;" />
+  <rect x="34" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 208ms;" />
+  <rect x="60" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 245ms;" />
+  <rect x="86" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 283ms;" />
+  <rect x="112" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 320ms;" />
+  <rect x="138" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 357ms;" />
+  <rect x="164" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 395ms;" />
+  <rect x="190" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 432ms;" />
+  <rect x="216" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 469ms;" />
+  <rect x="242" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 507ms;" />
+  <rect x="268" y="170" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 544ms;" />
+  <rect x="34" y="196" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 217ms;" />
+  <rect x="60" y="196" width="22" height="22" rx="3" fill="#00B4AB" class="pv-lg-light-grid-px" style="animation-delay: 255ms;" />
+  <rect x="86" y="196" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 292ms;" />
+  <rect x="112" y="196" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 329ms;" />
+  <rect x="138" y="196" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 367ms;" />
+  <rect x="164" y="196" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 404ms;" />
+  <rect x="190" y="196" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 441ms;" />
+  <rect x="216" y="196" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 479ms;" />
+  <rect x="242" y="196" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 516ms;" />
+  <rect x="268" y="196" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 553ms;" />
+  <rect x="34" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 227ms;" />
+  <rect x="60" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 264ms;" />
+  <rect x="86" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 301ms;" />
+  <rect x="112" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 339ms;" />
+  <rect x="138" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 376ms;" />
+  <rect x="164" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 413ms;" />
+  <rect x="190" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 451ms;" />
+  <rect x="216" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 488ms;" />
+  <rect x="242" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 525ms;" />
+  <rect x="268" y="222" width="22" height="22" rx="3" fill="#f1e05a" class="pv-lg-light-grid-px" style="animation-delay: 563ms;" />
+  <rect x="34" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 236ms;" />
+  <rect x="60" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 273ms;" />
+  <rect x="86" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 311ms;" />
+  <rect x="112" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 348ms;" />
+  <rect x="138" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 385ms;" />
+  <rect x="164" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 423ms;" />
+  <rect x="190" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 460ms;" />
+  <rect x="216" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 497ms;" />
+  <rect x="242" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 535ms;" />
+  <rect x="268" y="248" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 572ms;" />
+  <rect x="34" y="274" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 245ms;" />
+  <rect x="60" y="274" width="22" height="22" rx="3" fill="#e34c26" class="pv-lg-light-grid-px" style="animation-delay: 283ms;" />
+  <rect x="86" y="274" width="22" height="22" rx="3" fill="#3178c6" class="pv-lg-light-grid-px" style="animation-delay: 320ms;" />
+  <rect x="112" y="274" width="22" height="22" rx="3" fill="#3178c6" class="pv-lg-light-grid-px" style="animation-delay: 357ms;" />
+  <rect x="138" y="274" width="22" height="22" rx="3" fill="#3178c6" class="pv-lg-light-grid-px" style="animation-delay: 395ms;" />
+  <rect x="164" y="274" width="22" height="22" rx="3" fill="#3178c6" class="pv-lg-light-grid-px" style="animation-delay: 432ms;" />
+  <rect x="190" y="274" width="22" height="22" rx="3" fill="#3178c6" class="pv-lg-light-grid-px" style="animation-delay: 469ms;" />
+  <rect x="216" y="274" width="22" height="22" rx="3" fill="#3178c6" class="pv-lg-light-grid-px" style="animation-delay: 507ms;" />
+  <rect x="242" y="274" width="22" height="22" rx="3" fill="#3178c6" class="pv-lg-light-grid-px" style="animation-delay: 544ms;" />
+  <rect x="268" y="274" width="22" height="22" rx="3" fill="#3178c6" class="pv-lg-light-grid-px" style="animation-delay: 581ms;" />
+  <rect x="34" y="300" width="22" height="22" rx="3" fill="#3178c6" class="pv-lg-light-grid-px" style="animation-delay: 255ms;" />
+  <rect x="60" y="300" width="22" height="22" rx="3" fill="#b07219" class="pv-lg-light-grid-px" style="animation-delay: 292ms;" />
+  <rect x="86" y="300" width="22" height="22" rx="3" fill="#b07219" class="pv-lg-light-grid-px" style="animation-delay: 329ms;" />
+  <rect x="112" y="300" width="22" height="22" rx="3" fill="#b07219" class="pv-lg-light-grid-px" style="animation-delay: 367ms;" />
+  <rect x="138" y="300" width="22" height="22" rx="3" fill="#b07219" class="pv-lg-light-grid-px" style="animation-delay: 404ms;" />
+  <rect x="164" y="300" width="22" height="22" rx="3" fill="#b07219" class="pv-lg-light-grid-px" style="animation-delay: 441ms;" />
+  <rect x="190" y="300" width="22" height="22" rx="3" fill="#b07219" class="pv-lg-light-grid-px" style="animation-delay: 479ms;" />
+  <rect x="216" y="300" width="22" height="22" rx="3" fill="#663399" class="pv-lg-light-grid-px" style="animation-delay: 516ms;" />
+  <rect x="242" y="300" width="22" height="22" rx="3" fill="#663399" class="pv-lg-light-grid-px" style="animation-delay: 553ms;" />
+  <rect x="268" y="300" width="22" height="22" rx="3" fill="#663399" class="pv-lg-light-grid-px" style="animation-delay: 591ms;" />
+  <rect x="34" y="326" width="22" height="22" rx="3" fill="#4F5D95" class="pv-lg-light-grid-px" style="animation-delay: 264ms;" />
+  <rect x="60" y="326" width="22" height="22" rx="3" fill="#4F5D95" class="pv-lg-light-grid-px" style="animation-delay: 301ms;" />
+  <rect x="86" y="326" width="22" height="22" rx="3" fill="#4F5D95" class="pv-lg-light-grid-px" style="animation-delay: 339ms;" />
+  <rect x="112" y="326" width="22" height="22" rx="3" fill="#8b949e" class="pv-lg-light-grid-px" style="animation-delay: 376ms;" />
+  <rect x="138" y="326" width="22" height="22" rx="3" fill="#8b949e" class="pv-lg-light-grid-px" style="animation-delay: 413ms;" />
+  <rect x="164" y="326" width="22" height="22" rx="3" fill="#8b949e" class="pv-lg-light-grid-px" style="animation-delay: 451ms;" />
+  <rect x="190" y="326" width="22" height="22" rx="3" fill="#8b949e" class="pv-lg-light-grid-px" style="animation-delay: 488ms;" />
+  <rect x="216" y="326" width="22" height="22" rx="3" fill="#8b949e" class="pv-lg-light-grid-px" style="animation-delay: 525ms;" />
+  <rect x="242" y="326" width="22" height="22" rx="3" fill="#8b949e" class="pv-lg-light-grid-px" style="animation-delay: 563ms;" />
+  <rect x="268" y="326" width="22" height="22" rx="3" fill="#8b949e" class="pv-lg-light-grid-px" style="animation-delay: 600ms;" />
+</g>
+<g class="pv-lg-light-leg-0">
+  <rect x="330" y="98" width="268" height="24" rx="6" fill="#FFFFFF" stroke="#DEC7BD" stroke-width="1" />
+  <rect x="338" y="104" width="12" height="12" rx="2" fill="#00B4AB" />
+<text x="358" y="114" fill="#1E0B0C" font-size="12" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">Dart</text>
+<text x="588" y="114" fill="#7A5E5A" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">41.5% (42)</text>
+</g>
+<g class="pv-lg-light-leg-1">
+  <rect x="330" y="130" width="268" height="24" rx="6" fill="#FFFFFF" stroke="#DEC7BD" stroke-width="1" />
+  <rect x="338" y="136" width="12" height="12" rx="2" fill="#f1e05a" />
+<text x="358" y="146" fill="#1E0B0C" font-size="12" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">JavaScript</text>
+<text x="588" y="146" fill="#7A5E5A" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">17.8% (18)</text>
+</g>
+<g class="pv-lg-light-leg-2">
+  <rect x="330" y="162" width="268" height="24" rx="6" fill="#FFFFFF" stroke="#DEC7BD" stroke-width="1" />
+  <rect x="338" y="168" width="12" height="12" rx="2" fill="#e34c26" />
+<text x="358" y="178" fill="#1E0B0C" font-size="12" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">HTML</text>
+<text x="588" y="178" fill="#7A5E5A" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">12.4% (12)</text>
+</g>
+<g class="pv-lg-light-leg-3">
+  <rect x="330" y="194" width="268" height="24" rx="6" fill="#FFFFFF" stroke="#DEC7BD" stroke-width="1" />
+  <rect x="338" y="200" width="12" height="12" rx="2" fill="#3178c6" />
+<text x="358" y="210" fill="#1E0B0C" font-size="12" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">TypeScript</text>
+<text x="588" y="210" fill="#7A5E5A" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">9.0% (9)</text>
+</g>
+<g class="pv-lg-light-leg-4">
+  <rect x="330" y="226" width="268" height="24" rx="6" fill="#FFFFFF" stroke="#DEC7BD" stroke-width="1" />
+  <rect x="338" y="232" width="12" height="12" rx="2" fill="#b07219" />
+<text x="358" y="242" fill="#1E0B0C" font-size="12" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">Java</text>
+<text x="588" y="242" fill="#7A5E5A" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">6.1% (6)</text>
+</g>
+<g class="pv-lg-light-leg-5">
+  <rect x="330" y="258" width="268" height="24" rx="6" fill="#FFFFFF" stroke="#DEC7BD" stroke-width="1" />
+  <rect x="338" y="264" width="12" height="12" rx="2" fill="#663399" />
+<text x="358" y="274" fill="#1E0B0C" font-size="12" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">CSS</text>
+<text x="588" y="274" fill="#7A5E5A" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">3.0% (3)</text>
+</g>
+<g class="pv-lg-light-leg-6">
+  <rect x="330" y="290" width="268" height="24" rx="6" fill="#FFFFFF" stroke="#DEC7BD" stroke-width="1" />
+  <rect x="338" y="296" width="12" height="12" rx="2" fill="#4F5D95" />
+<text x="358" y="306" fill="#1E0B0C" font-size="12" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">PHP</text>
+<text x="588" y="306" fill="#7A5E5A" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">2.8% (3)</text>
+</g>
+<g class="pv-lg-light-leg-7">
+  <rect x="330" y="322" width="268" height="24" rx="6" fill="#FFFFFF" stroke="#DEC7BD" stroke-width="1" />
+  <rect x="338" y="328" width="12" height="12" rx="2" fill="#8b949e" />
+<text x="358" y="338" fill="#1E0B0C" font-size="12" font-weight="600" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" text-anchor="start">Other</text>
+<text x="588" y="338" fill="#7A5E5A" font-size="11" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">7.4% (7)</text>
+</g>
+<g id="light-languages-pulse" class="pixel-grid">
+  <rect x="34" y="386" width="8" height="8" rx="2" fill="#00B4AB" fill-opacity="0.9" class="pv-lg-light-pulse-px" style="animation-delay: 360ms;" />
+  <rect x="46" y="386" width="8" height="8" rx="2" fill="#f1e05a" fill-opacity="0.9" class="pv-lg-light-pulse-px" style="animation-delay: 234ms;" />
+  <rect x="58" y="386" width="8" height="8" rx="2" fill="#e34c26" fill-opacity="0.9" class="pv-lg-light-pulse-px" style="animation-delay: 111ms;" />
+  <rect x="70" y="386" width="8" height="8" rx="2" fill="#3178c6" fill-opacity="0.9" class="pv-lg-light-pulse-px" style="animation-delay: 0ms;" />
+  <rect x="82" y="386" width="8" height="8" rx="2" fill="#b07219" fill-opacity="0.9" class="pv-lg-light-pulse-px" style="animation-delay: 0ms;" />
+  <rect x="94" y="386" width="8" height="8" rx="2" fill="#663399" fill-opacity="0.9" class="pv-lg-light-pulse-px" style="animation-delay: 111ms;" />
+  <rect x="106" y="386" width="8" height="8" rx="2" fill="#4F5D95" fill-opacity="0.9" class="pv-lg-light-pulse-px" style="animation-delay: 234ms;" />
+  <rect x="118" y="386" width="8" height="8" rx="2" fill="#8b949e" fill-opacity="0.9" class="pv-lg-light-pulse-px" style="animation-delay: 360ms;" />
+</g>
+<text x="606" y="394" fill="#7A5E5A" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">1 SQUARE = 1% OF DETECTED REPOSITORY BYTES</text>
+</svg>

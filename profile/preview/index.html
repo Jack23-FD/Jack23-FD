@@ -255,7 +255,115 @@
       </div>
     </header>
 
-    <section class="grid-cards" aria-label="Generated Theme Cards">
+    <section class="grid-cards" aria-label="Phase 6 Streak Cards">
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Dark Theme — streak.svg (1280x420)</h2>
+          <span class="badge">Dark</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-streak-dark" type="image/svg+xml" data="/cards/dark/streak.svg" aria-label="Dark theme streak card"></object>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Light Theme — streak.svg (1280x420)</h2>
+          <span class="badge">Light</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-streak-light" type="image/svg+xml" data="/cards/light/streak.svg" aria-label="Light theme streak card"></object>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid-cards" aria-label="Phase 6 Stats and Languages Cards">
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Dark Theme — stats.svg (630x420)</h2>
+          <span class="badge">Dark</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-stats-dark" type="image/svg+xml" data="/cards/dark/stats.svg" aria-label="Dark theme stats card"></object>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Dark Theme — languages.svg (630x420)</h2>
+          <span class="badge">Dark</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-languages-dark" type="image/svg+xml" data="/cards/dark/languages.svg" aria-label="Dark theme languages card"></object>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Light Theme — stats.svg (630x420)</h2>
+          <span class="badge">Light</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-stats-light" type="image/svg+xml" data="/cards/light/stats.svg" aria-label="Light theme stats card"></object>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Light Theme — languages.svg (630x420)</h2>
+          <span class="badge">Light</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-languages-light" type="image/svg+xml" data="/cards/light/languages.svg" aria-label="Light theme languages card"></object>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid-cards" aria-label="Phase 4 About Cards">
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Dark Theme — about.svg (1280x420)</h2>
+          <span class="badge">Dark</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-about-dark" type="image/svg+xml" data="/cards/dark/about.svg" aria-label="Dark theme developer about card"></object>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Light Theme — about.svg (1280x420)</h2>
+          <span class="badge">Light</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-about-light" type="image/svg+xml" data="/cards/light/about.svg" aria-label="Light theme developer about card"></object>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid-cards" aria-label="Phase 3 Header Cards">
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Dark Theme — header.svg (1280x420)</h2>
+          <span class="badge">Dark</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-header-dark" type="image/svg+xml" data="/cards/dark/header.svg" aria-label="Dark theme profile header"></object>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2 class="card-title">Light Theme — header.svg (1280x420)</h2>
+          <span class="badge">Light</span>
+        </div>
+        <div class="svg-frame">
+          <object id="svg-header-light" type="image/svg+xml" data="/cards/light/header.svg" aria-label="Light theme profile header"></object>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid-cards" aria-label="Phase 2 Engine Test Cards">
       <article class="card">
         <div class="card-header">
           <h2 class="card-title">Dark Theme — engine-test.svg</h2>
@@ -306,6 +414,16 @@
 
     function reloadSvgs() {
       const ts = Date.now();
+      document.getElementById('svg-streak-dark').data = `/cards/dark/streak.svg?t=${ts}`;
+      document.getElementById('svg-streak-light').data = `/cards/light/streak.svg?t=${ts}`;
+      document.getElementById('svg-stats-dark').data = `/cards/dark/stats.svg?t=${ts}`;
+      document.getElementById('svg-stats-light').data = `/cards/light/stats.svg?t=${ts}`;
+      document.getElementById('svg-languages-dark').data = `/cards/dark/languages.svg?t=${ts}`;
+      document.getElementById('svg-languages-light').data = `/cards/light/languages.svg?t=${ts}`;
+      document.getElementById('svg-about-dark').data = `/cards/dark/about.svg?t=${ts}`;
+      document.getElementById('svg-about-light').data = `/cards/light/about.svg?t=${ts}`;
+      document.getElementById('svg-header-dark').data = `/cards/dark/header.svg?t=${ts}`;
+      document.getElementById('svg-header-light').data = `/cards/light/header.svg?t=${ts}`;
       document.getElementById('svg-dark').data = `/cards/dark/engine-test.svg?t=${ts}`;
       document.getElementById('svg-light').data = `/cards/light/engine-test.svg?t=${ts}`;
     }

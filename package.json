@@ -8,6 +8,10 @@
     "node": ">=20.0.0"
   },
   "scripts": {
+    "fetch": "node profile/fetch/run-fetch.mjs",
+    "validate:data": "node profile/validation/run-validate-data.mjs",
+    "test:fetch": "node --test profile/fetch/fetch.test.mjs",
+    "test:analytics": "node --test profile/render/analytics/analytics.test.mjs",
     "build": "node profile/render/build.mjs",
     "preview": "node profile/render/preview.mjs",
     "validate": "node profile/render/validate.mjs"
