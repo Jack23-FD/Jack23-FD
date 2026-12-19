@@ -1,4 +1,4 @@
-import { createPixelGrid, renderPixelGrid } from '../engine/pixel-grid.mjs';
+import { createPixelGrid, renderOptimizedPixelGrid, renderPixelGrid } from '../engine/pixel-grid.mjs';
 import { processAvatarToPixelGrid } from '../engine/pixel-image.mjs';
 import { createPixelTextGrid } from '../engine/pixel-text.mjs';
 import { pixelBuild, pixelPulse, pixelReveal } from '../engine/pixel-animation.mjs';
@@ -80,13 +80,13 @@ export async function generateHeaderCard(config, themeName = 'dark') {
     alphaThreshold: config.engine.avatarGrid.alphaThreshold
   });
 
-  const avatarAnim = pixelBuild(avatarGrid, {
-    scopeId: `pv-hdr-${themeName}-avatar`,
-    duration: 1100,
-    delay: 120,
-    delayStep: 6,
-    direction: 'center-out',
-    lifecycle: 'once'
+  const avatarAnim = renderOptimizedPixelGrid(avatarGrid, {
+    groupId: `${themeName}-header-avatar`,
+    scopePrefix: `pv-hdr-${themeName}-av`,
+    bands: 20,
+    duration: 550,
+    delay: 80,
+    delayStep: 35
   });
 
   // 3. Right Section: Contribution backdrop + JAWAHAR 5x7 pixel typography
@@ -188,6 +188,9 @@ export async function generateHeaderCard(config, themeName = 'dark') {
   });
 
   const glowFilterId = `pv-hdr-${themeName}-glow`;
+  const sweepClipId = `pv-hdr-${themeName}-sweep-clip`;
+  const sweepGradId = `pv-hdr-${themeName}-sweep-grad`;
+  const sweepClass = `pv-hdr-${themeName}-sweep`;
   const subtitleClass = `pv-hdr-${themeName}-sub`;
   const shine = svgGlassShine({
     scopeId: `pv-hdr-${themeName}-shine`,
@@ -195,11 +198,20 @@ export async function generateHeaderCard(config, themeName = 'dark') {
     height,
     rx: 16,
     durationMs: 6500,
-    delayMs: 1800,
+    delayMs: 2400,
     opacity: themeName === 'light' ? 0.28 : 0.14
   });
 
   const customCss = `
+.${sweepClass} {
+  animation: ${sweepClass}-kf 950ms ease-in-out 1350ms 1 both;
+}
+@keyframes ${sweepClass}-kf {
+  0% { transform: translateX(-160px); opacity: 0; }
+  20% { opacity: 0.9; }
+  85% { opacity: 0.9; }
+  100% { transform: translateX(${nameGrid.width + 120}px); opacity: 0; }
+}
 .${subtitleClass} {
   opacity: 1;
   animation: ${subtitleClass}-kf 700ms ease-out 750ms 1 both;
@@ -210,6 +222,7 @@ export async function generateHeaderCard(config, themeName = 'dark') {
 }
 ${shine.css}
 @media (prefers-reduced-motion: reduce) {
+  .${sweepClass} { display: none !important; animation: none !important; }
   .${subtitleClass} { animation: none !important; opacity: 1 !important; transform: none !important; }
 }
 `.trim();
@@ -222,6 +235,14 @@ ${shine.css}
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
+    <clipPath id="${sweepClipId}">
+      <rect x="${nameX}" y="${nameY}" width="${nameGrid.width}" height="${nameGrid.height}" rx="4" />
+    </clipPath>
+    <linearGradient id="${sweepGradId}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${theme.accent}" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="${theme.accent}" stop-opacity="0" />
+    </linearGradient>
     ${shine.defs}
   `;
 
@@ -235,13 +256,9 @@ ${shine.css}
       omitEmpty: true,
       pixelAttributes: (px) => bgAnim.getPixelAttributes(px)
     }),
-    // 40x40 Portrait with subtle glow
+    // 160x160 RLE-optimized Portrait with subtle glow
     `<g filter="url(#${glowFilterId})">`,
-    renderPixelGrid(avatarGrid, {
-      groupId: `${themeName}-header-avatar`,
-      omitEmpty: true,
-      pixelAttributes: (px) => avatarAnim.getPixelAttributes(px)
-    }),
+    avatarAnim.svg,
     `</g>`,
     // Contribution grid + JAWAHAR pixel name
     renderPixelGrid(contribGrid, {
@@ -254,6 +271,10 @@ ${shine.css}
       omitEmpty: true,
       pixelAttributes: (px) => nameAnim.getPixelAttributes(px)
     }),
+    // One-time red light sweep clipped to name box
+    `<g clip-path="url(#${sweepClipId})">`,
+    `  <rect class="${sweepClass}" x="${nameX}" y="${nameY - 6}" width="140" height="${nameGrid.height + 12}" fill="url(#${sweepGradId})" />`,
+    `</g>`,
     // Subtitle block (Role, Location, Divider, Tagline, Handle)
     `<g class="${subtitleClass}">`,
     svgText({
