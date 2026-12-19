@@ -1,7 +1,7 @@
 import { createPixelGrid, renderPixelGrid } from '../engine/pixel-grid.mjs';
 import { pixelBuild, pixelPulse, pixelReveal } from '../engine/pixel-animation.mjs';
 import { getThemePalette } from '../engine/pixel-colors.mjs';
-import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgText } from '../engine/svg-builder.mjs';
+import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgGlassShine, svgText } from '../engine/svg-builder.mjs';
 import { tryLoadGitHubData } from '../analytics/analytics-utils.mjs';
 import { computeLanguageDistribution } from '../analytics/language-engine.mjs';
 
@@ -116,10 +116,11 @@ export async function generateLanguagesCard(config, themeName = 'dark', { github
 
     const gridAnim = pixelBuild(grid, {
       scopeId: `pv-lg-${themeName}-grid`,
-      duration: cycleMs,
-      delay: 180,
-      delayStep: 42,
-      direction: 'ltr'
+      duration: 900,
+      delay: 120,
+      delayStep: 28,
+      direction: 'ltr',
+      lifecycle: 'once'
     });
     cssBlocks.push(gridAnim.css);
 
@@ -131,18 +132,16 @@ export async function generateLanguagesCard(config, themeName = 'dark', { github
     const legendItems = langDist.languages.map((lang, idx) => {
       const ly = legendY + idx * rowStep;
       const cls = `pv-lg-${themeName}-leg-${idx}`;
-      const startPct = 10 + idx * 2;
-      const endPct = startPct + 8;
+      const legDelayMs = 280 + idx * 80;
 
       cssBlocks.push(`
 .${cls} {
   opacity: 1;
-  animation: ${cls}-kf ${cycleMs}ms ease-out infinite both;
+  animation: ${cls}-kf 500ms ease-out ${legDelayMs}ms 1 both;
 }
 @keyframes ${cls}-kf {
-  0%, ${startPct}% { opacity: 0; transform: translateX(8px); }
-  ${endPct}%, 82% { opacity: 1; transform: translateX(0); }
-  92%, 100% { opacity: 0; transform: translateX(4px); }
+  0% { opacity: 0; transform: translateX(8px); }
+  100% { opacity: 1; transform: translateX(0); }
 }
 @media (prefers-reduced-motion: reduce) {
   .${cls} { animation: none !important; opacity: 1 !important; transform: none !important; }
@@ -194,6 +193,17 @@ export async function generateLanguagesCard(config, themeName = 'dark', { github
     });
     cssBlocks.push(pulseAnim.css);
 
+    const shine = svgGlassShine({
+      scopeId: `pv-lg-${themeName}-shine`,
+      width,
+      height,
+      rx: 16,
+      durationMs: 6500,
+      delayMs: 1800,
+      opacity: themeName === 'light' ? 0.28 : 0.14
+    });
+    cssBlocks.push(shine.css);
+
     body.push(
       `<rect x="24" y="82" width="276" height="276" rx="10" fill="${escapeXml(theme.surface)}" stroke="${escapeXml(theme.border)}" stroke-width="1" />`,
       renderPixelGrid(grid, {
@@ -213,8 +223,33 @@ export async function generateLanguagesCard(config, themeName = 'dark', { github
         fontSize: 10,
         fontWeight: 600,
         anchor: 'end'
-      })
+      }),
+      shine.svg
     );
+
+    const svg = buildSvgDocument({
+      id: `pixelverse-languages-${themeName}`,
+      width,
+      height,
+      title: `Programming Language Distribution (${themeName} theme)`,
+      description: '10x10 (100-square) language byte distribution from GitHub repositories.',
+      styles: cssBlocks.join('\n'),
+      defs: shine.defs,
+      body
+    });
+
+    return {
+      svg,
+      meta: {
+        theme: themeName,
+        width,
+        height,
+        available: langDist.available,
+        languageCount: langDist.languages.length,
+        squareSum: langDist.squares.length,
+        reason: unavailableReason
+      }
+    };
   }
 
   const svg = buildSvgDocument({

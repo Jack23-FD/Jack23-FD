@@ -6,14 +6,12 @@
   transform-box: fill-box;
   transform-origin: center;
   opacity: 1;
-  animation: pv-sk-dark-cal-kf 14000ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+  animation: pv-sk-dark-cal-kf 950ms cubic-bezier(0.25, 1, 0.5, 1) 1 both;
 }
 @keyframes pv-sk-dark-cal-kf {
-  0% { opacity: 0; transform: scale(0.2); }
-  18% { opacity: 1; transform: scale(1); }
-  68% { opacity: 1; transform: scale(1); }
-  84% { opacity: 0; transform: scale(0.2); }
-  100% { opacity: 0; transform: scale(0.2); }
+  0% { opacity: 0; transform: scale(0.3); }
+  75% { opacity: 1; transform: scale(1.04); }
+  100% { opacity: 1; transform: scale(1); }
 }
 @media (prefers-reduced-motion: reduce) {
   .pv-sk-dark-cal-px {
@@ -32,17 +30,17 @@
 @media (prefers-reduced-motion: reduce) {
   .pv-sk-dark-hl { animation: none !important; stroke-opacity: 0.9 !important; }
 }
-.pv-sk-dark-sweep {
-  animation: pv-sk-dark-sweep-kf 14000ms ease-in-out infinite;
+.pv-sk-dark-shine-bar {
+  animation: pv-sk-dark-shine-bar-kf 6500ms ease-in-out 1800ms infinite;
 }
-@keyframes pv-sk-dark-sweep-kf {
-  0%, 34% { transform: translateX(-160px); opacity: 0; }
-  40% { opacity: 0.7; }
-  58% { transform: translateX(1229px); opacity: 0.7; }
-  64%, 100% { transform: translateX(1229px); opacity: 0; }
+@keyframes pv-sk-dark-shine-bar-kf {
+  0%, 15% { transform: translateX(-702px) skewX(-20deg); opacity: 0; }
+  25% { opacity: 1; }
+  52% { transform: translateX(1700px) skewX(-20deg); opacity: 1; }
+  56%, 100% { transform: translateX(1700px) skewX(-20deg); opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pv-sk-dark-sweep { display: none !important; animation: none !important; }
+  .pv-sk-dark-shine-bar { display: none !important; animation: none !important; }
 }
 .pv-sk-dark-leg-px {
   transform-box: fill-box;
@@ -63,13 +61,13 @@
 }
   </style>
   <defs>
-<clipPath id="pv-sk-dark-sweep-clip">
-      <rect x="88" y="198" width="1109" height="143" rx="4" />
+<clipPath id="pv-sk-dark-shine-clip">
+      <rect x="1" y="1" width="1278" height="418" rx="16" />
     </clipPath>
-    <linearGradient id="pv-sk-dark-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E1141A" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.4" />
-      <stop offset="100%" stop-color="#E1141A" stop-opacity="0" />
+    <linearGradient id="pv-sk-dark-shine-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
   </defs>
 <rect x="0.5" y="0.5" width="1279" height="419" rx="16" fill="#140A0B" stroke="#3F1E22" stroke-width="1" />
@@ -109,385 +107,382 @@
 <text x="1054" y="188" fill="#A98F8B" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">NOV</text>
 <text x="1138" y="188" fill="#A98F8B" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">DEC</text>
 <g id="dark-streak-calendar" class="pixel-grid">
-  <rect x="88" y="198" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 150ms;" />
-  <rect x="109" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 170ms;" />
-  <rect x="130" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 190ms;" />
-  <rect x="151" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 209ms;" />
-  <rect x="172" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 229ms;" />
-  <rect x="193" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 249ms;" />
-  <rect x="214" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 269ms;" />
-  <rect x="235" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 289ms;" />
-  <rect x="256" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 309ms;" />
-  <rect x="277" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 328ms;" />
-  <rect x="298" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 348ms;" />
-  <rect x="319" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 368ms;" />
-  <rect x="340" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 388ms;" />
-  <rect x="361" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 408ms;" />
-  <rect x="382" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 427ms;" />
-  <rect x="403" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 447ms;" />
-  <rect x="424" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 467ms;" />
-  <rect x="445" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 487ms;" />
-  <rect x="466" y="198" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 507ms;" />
-  <rect x="487" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 526ms;" />
-  <rect x="508" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 546ms;" />
-  <rect x="529" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 566ms;" />
-  <rect x="550" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 586ms;" />
-  <rect x="571" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 606ms;" />
-  <rect x="592" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 626ms;" />
-  <rect x="613" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 645ms;" />
-  <rect x="634" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 665ms;" />
-  <rect x="655" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 685ms;" />
-  <rect x="676" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 705ms;" />
-  <rect x="697" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 725ms;" />
-  <rect x="718" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 744ms;" />
-  <rect x="739" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 764ms;" />
-  <rect x="760" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 784ms;" />
-  <rect x="781" y="198" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 804ms;" />
-  <rect x="802" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 824ms;" />
-  <rect x="823" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 843ms;" />
-  <rect x="844" y="198" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 863ms;" />
-  <rect x="865" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 883ms;" />
-  <rect x="886" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 903ms;" />
-  <rect x="907" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 923ms;" />
-  <rect x="928" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 943ms;" />
-  <rect x="949" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 962ms;" />
-  <rect x="970" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 982ms;" />
-  <rect x="991" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1002ms;" />
-  <rect x="1012" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1022ms;" />
-  <rect x="1033" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1042ms;" />
-  <rect x="1054" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1061ms;" />
-  <rect x="1075" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1081ms;" />
-  <rect x="1096" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1101ms;" />
-  <rect x="1117" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1121ms;" />
-  <rect x="1138" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1141ms;" />
-  <rect x="1159" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1160ms;" />
-  <rect x="1180" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1180ms;" />
-  <rect x="88" y="219" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 155ms;" />
-  <rect x="109" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 175ms;" />
-  <rect x="130" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 195ms;" />
-  <rect x="151" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 214ms;" />
-  <rect x="172" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 234ms;" />
-  <rect x="193" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 254ms;" />
-  <rect x="214" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 274ms;" />
-  <rect x="235" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 294ms;" />
-  <rect x="256" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 313ms;" />
-  <rect x="277" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 333ms;" />
-  <rect x="298" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 353ms;" />
-  <rect x="319" y="219" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 373ms;" />
-  <rect x="340" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 393ms;" />
-  <rect x="361" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 413ms;" />
-  <rect x="382" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 432ms;" />
-  <rect x="403" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 452ms;" />
-  <rect x="424" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 472ms;" />
-  <rect x="445" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 492ms;" />
-  <rect x="466" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 512ms;" />
-  <rect x="487" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 531ms;" />
-  <rect x="508" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 551ms;" />
-  <rect x="529" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 571ms;" />
-  <rect x="550" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 591ms;" />
-  <rect x="571" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 611ms;" />
-  <rect x="592" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 630ms;" />
-  <rect x="613" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 650ms;" />
-  <rect x="634" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 670ms;" />
-  <rect x="655" y="219" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 690ms;" />
-  <rect x="676" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 710ms;" />
-  <rect x="697" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 730ms;" />
-  <rect x="718" y="219" width="17" height="17" rx="3" fill="#A61820" class="pv-sk-dark-cal-px" style="animation-delay: 749ms;" />
-  <rect x="739" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 769ms;" />
-  <rect x="760" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 789ms;" />
-  <rect x="781" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 809ms;" />
-  <rect x="802" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 829ms;" />
-  <rect x="823" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 848ms;" />
-  <rect x="844" y="219" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 868ms;" />
-  <rect x="865" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 888ms;" />
-  <rect x="886" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 908ms;" />
-  <rect x="907" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 928ms;" />
-  <rect x="928" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 947ms;" />
-  <rect x="949" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 967ms;" />
-  <rect x="970" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 987ms;" />
-  <rect x="991" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1007ms;" />
-  <rect x="1012" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1027ms;" />
-  <rect x="1033" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1047ms;" />
-  <rect x="1054" y="219" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 1066ms;" />
-  <rect x="1075" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1086ms;" />
-  <rect x="1096" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1106ms;" />
-  <rect x="1117" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1126ms;" />
-  <rect x="1138" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1146ms;" />
-  <rect x="1159" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1165ms;" />
-  <rect x="1180" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1185ms;" />
-  <rect x="88" y="240" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 160ms;" />
-  <rect x="109" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 180ms;" />
-  <rect x="130" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 200ms;" />
-  <rect x="151" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 219ms;" />
-  <rect x="172" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 239ms;" />
-  <rect x="193" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 259ms;" />
-  <rect x="214" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 279ms;" />
-  <rect x="235" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 299ms;" />
-  <rect x="256" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 318ms;" />
-  <rect x="277" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 338ms;" />
-  <rect x="298" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 358ms;" />
-  <rect x="319" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 378ms;" />
-  <rect x="340" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 398ms;" />
-  <rect x="361" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 417ms;" />
-  <rect x="382" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 437ms;" />
-  <rect x="403" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 457ms;" />
-  <rect x="424" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 477ms;" />
-  <rect x="445" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 497ms;" />
-  <rect x="466" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 517ms;" />
-  <rect x="487" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 536ms;" />
-  <rect x="508" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 556ms;" />
-  <rect x="529" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 576ms;" />
-  <rect x="550" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 596ms;" />
-  <rect x="571" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 616ms;" />
-  <rect x="592" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 635ms;" />
-  <rect x="613" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 655ms;" />
-  <rect x="634" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 675ms;" />
-  <rect x="655" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 695ms;" />
-  <rect x="676" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 715ms;" />
-  <rect x="697" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 734ms;" />
-  <rect x="718" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 754ms;" />
-  <rect x="739" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 774ms;" />
-  <rect x="760" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 794ms;" />
-  <rect x="781" y="240" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 814ms;" />
-  <rect x="802" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 834ms;" />
-  <rect x="823" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 853ms;" />
-  <rect x="844" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 873ms;" />
-  <rect x="865" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 893ms;" />
-  <rect x="886" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 913ms;" />
-  <rect x="907" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 933ms;" />
-  <rect x="928" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 952ms;" />
-  <rect x="949" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 972ms;" />
-  <rect x="970" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 992ms;" />
-  <rect x="991" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1012ms;" />
-  <rect x="1012" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1032ms;" />
-  <rect x="1033" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1051ms;" />
-  <rect x="1054" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1071ms;" />
-  <rect x="1075" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1091ms;" />
-  <rect x="1096" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1111ms;" />
-  <rect x="1117" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1131ms;" />
-  <rect x="1138" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1151ms;" />
-  <rect x="1159" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1170ms;" />
-  <rect x="1180" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1190ms;" />
-  <rect x="88" y="261" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 165ms;" />
-  <rect x="109" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 185ms;" />
-  <rect x="130" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 204ms;" />
-  <rect x="151" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 224ms;" />
-  <rect x="172" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 244ms;" />
-  <rect x="193" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 264ms;" />
-  <rect x="214" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 284ms;" />
-  <rect x="235" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 304ms;" />
-  <rect x="256" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 323ms;" />
-  <rect x="277" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 343ms;" />
-  <rect x="298" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 363ms;" />
-  <rect x="319" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 383ms;" />
-  <rect x="340" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 403ms;" />
-  <rect x="361" y="261" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 422ms;" />
-  <rect x="382" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 442ms;" />
-  <rect x="403" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 462ms;" />
-  <rect x="424" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 482ms;" />
-  <rect x="445" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 502ms;" />
-  <rect x="466" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 521ms;" />
-  <rect x="487" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 541ms;" />
-  <rect x="508" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 561ms;" />
-  <rect x="529" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 581ms;" />
-  <rect x="550" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 601ms;" />
-  <rect x="571" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 621ms;" />
-  <rect x="592" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 640ms;" />
-  <rect x="613" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 660ms;" />
-  <rect x="634" y="261" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 680ms;" />
-  <rect x="655" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 700ms;" />
-  <rect x="676" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 720ms;" />
-  <rect x="697" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 739ms;" />
-  <rect x="718" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 759ms;" />
-  <rect x="739" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 779ms;" />
-  <rect x="760" y="261" width="17" height="17" rx="3" fill="#A61820" class="pv-sk-dark-cal-px" style="animation-delay: 799ms;" />
-  <rect x="781" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 819ms;" />
-  <rect x="802" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 839ms;" />
-  <rect x="823" y="261" width="17" height="17" rx="3" fill="#A61820" class="pv-sk-dark-cal-px" style="animation-delay: 858ms;" />
-  <rect x="844" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 878ms;" />
-  <rect x="865" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 898ms;" />
-  <rect x="886" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 918ms;" />
-  <rect x="907" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 938ms;" />
-  <rect x="928" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 957ms;" />
-  <rect x="949" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 977ms;" />
-  <rect x="970" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 997ms;" />
-  <rect x="991" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1017ms;" />
-  <rect x="1012" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1037ms;" />
-  <rect x="1033" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1056ms;" />
-  <rect x="1054" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1076ms;" />
-  <rect x="1075" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1096ms;" />
-  <rect x="1096" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1116ms;" />
-  <rect x="1117" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1136ms;" />
-  <rect x="1138" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1156ms;" />
-  <rect x="1159" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1175ms;" />
-  <rect x="1180" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1195ms;" />
-  <rect x="88" y="282" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 170ms;" />
-  <rect x="109" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 190ms;" />
-  <rect x="130" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 209ms;" />
-  <rect x="151" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 229ms;" />
-  <rect x="172" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 249ms;" />
-  <rect x="193" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 269ms;" />
-  <rect x="214" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 289ms;" />
-  <rect x="235" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 309ms;" />
-  <rect x="256" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 328ms;" />
-  <rect x="277" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 348ms;" />
-  <rect x="298" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 368ms;" />
-  <rect x="319" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 388ms;" />
-  <rect x="340" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 408ms;" />
-  <rect x="361" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 427ms;" />
-  <rect x="382" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 447ms;" />
-  <rect x="403" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 467ms;" />
-  <rect x="424" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 487ms;" />
-  <rect x="445" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 507ms;" />
-  <rect x="466" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 526ms;" />
-  <rect x="487" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 546ms;" />
-  <rect x="508" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 566ms;" />
-  <rect x="529" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 586ms;" />
-  <rect x="550" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 606ms;" />
-  <rect x="571" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 626ms;" />
-  <rect x="592" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 645ms;" />
-  <rect x="613" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 665ms;" />
-  <rect x="634" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 685ms;" />
-  <rect x="655" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 705ms;" />
-  <rect x="676" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 725ms;" />
-  <rect x="697" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 744ms;" />
-  <rect x="718" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 764ms;" />
-  <rect x="739" y="282" width="17" height="17" rx="3" fill="#A61820" class="pv-sk-dark-cal-px" style="animation-delay: 784ms;" />
-  <rect x="760" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 804ms;" />
-  <rect x="781" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 824ms;" />
-  <rect x="802" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 843ms;" />
-  <rect x="823" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 863ms;" />
-  <rect x="844" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 883ms;" />
-  <rect x="865" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 903ms;" />
-  <rect x="886" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 923ms;" />
-  <rect x="907" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 943ms;" />
-  <rect x="928" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 962ms;" />
-  <rect x="949" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 982ms;" />
-  <rect x="970" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1002ms;" />
-  <rect x="991" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1022ms;" />
-  <rect x="1012" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1042ms;" />
-  <rect x="1033" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1061ms;" />
-  <rect x="1054" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1081ms;" />
-  <rect x="1075" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1101ms;" />
-  <rect x="1096" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1121ms;" />
-  <rect x="1117" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1141ms;" />
-  <rect x="1138" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1160ms;" />
-  <rect x="1159" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1180ms;" />
-  <rect x="1180" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 1200ms;" />
-  <rect x="88" y="303" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 175ms;" />
-  <rect x="109" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 195ms;" />
-  <rect x="130" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 214ms;" />
-  <rect x="151" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 234ms;" />
-  <rect x="172" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 254ms;" />
-  <rect x="193" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 274ms;" />
-  <rect x="214" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 294ms;" />
-  <rect x="235" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 313ms;" />
-  <rect x="256" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 333ms;" />
-  <rect x="277" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 353ms;" />
-  <rect x="298" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 373ms;" />
-  <rect x="319" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 393ms;" />
-  <rect x="340" y="303" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 413ms;" />
-  <rect x="361" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 432ms;" />
-  <rect x="382" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 452ms;" />
-  <rect x="403" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 472ms;" />
-  <rect x="424" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 492ms;" />
-  <rect x="445" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 512ms;" />
-  <rect x="466" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 531ms;" />
-  <rect x="487" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 551ms;" />
-  <rect x="508" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 571ms;" />
-  <rect x="529" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 591ms;" />
-  <rect x="550" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 611ms;" />
-  <rect x="571" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 630ms;" />
-  <rect x="592" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 650ms;" />
-  <rect x="613" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 670ms;" />
-  <rect x="634" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 690ms;" />
-  <rect x="655" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 710ms;" />
-  <rect x="676" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 730ms;" />
-  <rect x="697" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 749ms;" />
-  <rect x="718" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 769ms;" />
-  <rect x="739" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 789ms;" />
-  <rect x="760" y="303" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 809ms;" />
-  <rect x="781" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 829ms;" />
-  <rect x="802" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 848ms;" />
-  <rect x="823" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 868ms;" />
-  <rect x="844" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 888ms;" />
-  <rect x="865" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 908ms;" />
-  <rect x="886" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 928ms;" />
-  <rect x="907" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 947ms;" />
-  <rect x="928" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 967ms;" />
-  <rect x="949" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 987ms;" />
-  <rect x="970" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1007ms;" />
-  <rect x="991" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1027ms;" />
-  <rect x="1012" y="303" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 1047ms;" />
-  <rect x="1033" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1066ms;" />
-  <rect x="1054" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1086ms;" />
-  <rect x="1075" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1106ms;" />
-  <rect x="1096" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1126ms;" />
-  <rect x="1117" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1146ms;" />
-  <rect x="1138" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1165ms;" />
-  <rect x="1159" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1185ms;" />
-  <rect x="1180" y="303" width="17" height="17" rx="3" fill="#FF5A5F" class="pv-sk-dark-cal-px" style="animation-delay: 1205ms;" />
-  <rect x="88" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 180ms;" />
-  <rect x="109" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 200ms;" />
-  <rect x="130" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 219ms;" />
-  <rect x="151" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 239ms;" />
-  <rect x="172" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 259ms;" />
-  <rect x="193" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 279ms;" />
-  <rect x="214" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 299ms;" />
-  <rect x="235" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 318ms;" />
-  <rect x="256" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 338ms;" />
-  <rect x="277" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 358ms;" />
-  <rect x="298" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 378ms;" />
-  <rect x="319" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 398ms;" />
-  <rect x="340" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 417ms;" />
-  <rect x="361" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 437ms;" />
-  <rect x="382" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 457ms;" />
-  <rect x="403" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 477ms;" />
-  <rect x="424" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 497ms;" />
-  <rect x="445" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 517ms;" />
-  <rect x="466" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 536ms;" />
-  <rect x="487" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 556ms;" />
-  <rect x="508" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 576ms;" />
-  <rect x="529" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 596ms;" />
-  <rect x="550" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 616ms;" />
-  <rect x="571" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 635ms;" />
-  <rect x="592" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 655ms;" />
-  <rect x="613" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 675ms;" />
-  <rect x="634" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 695ms;" />
-  <rect x="655" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 715ms;" />
-  <rect x="676" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 734ms;" />
-  <rect x="697" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 754ms;" />
-  <rect x="718" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 774ms;" />
-  <rect x="739" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 794ms;" />
-  <rect x="760" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 814ms;" />
-  <rect x="781" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 834ms;" />
-  <rect x="802" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 853ms;" />
-  <rect x="823" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 873ms;" />
-  <rect x="844" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 893ms;" />
-  <rect x="865" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 913ms;" />
-  <rect x="886" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 933ms;" />
-  <rect x="907" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 952ms;" />
-  <rect x="928" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 972ms;" />
-  <rect x="949" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 992ms;" />
-  <rect x="970" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1012ms;" />
-  <rect x="991" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1032ms;" />
-  <rect x="1012" y="324" width="17" height="17" rx="3" fill="#FF5A5F" class="pv-sk-dark-cal-px" style="animation-delay: 1051ms;" />
-  <rect x="1033" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1071ms;" />
-  <rect x="1054" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1091ms;" />
-  <rect x="1075" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1111ms;" />
-  <rect x="1096" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1131ms;" />
-  <rect x="1117" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1151ms;" />
-  <rect x="1138" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1170ms;" />
-  <rect x="1159" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1190ms;" />
-  <rect x="1180" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 1210ms;" />
+  <rect x="88" y="198" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 120ms;" />
+  <rect x="109" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 134ms;" />
+  <rect x="130" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 148ms;" />
+  <rect x="151" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 162ms;" />
+  <rect x="172" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 175ms;" />
+  <rect x="193" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 189ms;" />
+  <rect x="214" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 203ms;" />
+  <rect x="235" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 217ms;" />
+  <rect x="256" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 231ms;" />
+  <rect x="277" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 245ms;" />
+  <rect x="298" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 259ms;" />
+  <rect x="319" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 273ms;" />
+  <rect x="340" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 286ms;" />
+  <rect x="361" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 300ms;" />
+  <rect x="382" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 314ms;" />
+  <rect x="403" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 328ms;" />
+  <rect x="424" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 342ms;" />
+  <rect x="445" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 356ms;" />
+  <rect x="466" y="198" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 370ms;" />
+  <rect x="487" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 384ms;" />
+  <rect x="508" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 397ms;" />
+  <rect x="529" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 411ms;" />
+  <rect x="550" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 425ms;" />
+  <rect x="571" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 439ms;" />
+  <rect x="592" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 453ms;" />
+  <rect x="613" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 467ms;" />
+  <rect x="634" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 481ms;" />
+  <rect x="655" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 494ms;" />
+  <rect x="676" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 508ms;" />
+  <rect x="697" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 522ms;" />
+  <rect x="718" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 536ms;" />
+  <rect x="739" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 550ms;" />
+  <rect x="760" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 564ms;" />
+  <rect x="781" y="198" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 578ms;" />
+  <rect x="802" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 592ms;" />
+  <rect x="823" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 605ms;" />
+  <rect x="844" y="198" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 619ms;" />
+  <rect x="865" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 633ms;" />
+  <rect x="886" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 647ms;" />
+  <rect x="907" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 661ms;" />
+  <rect x="928" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 675ms;" />
+  <rect x="949" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 689ms;" />
+  <rect x="970" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 703ms;" />
+  <rect x="991" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 716ms;" />
+  <rect x="1012" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 730ms;" />
+  <rect x="1033" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 744ms;" />
+  <rect x="1054" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 758ms;" />
+  <rect x="1075" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 772ms;" />
+  <rect x="1096" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 786ms;" />
+  <rect x="1117" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 800ms;" />
+  <rect x="1138" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 813ms;" />
+  <rect x="1159" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 827ms;" />
+  <rect x="1180" y="198" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 841ms;" />
+  <rect x="88" y="219" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 123ms;" />
+  <rect x="109" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 137ms;" />
+  <rect x="130" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 151ms;" />
+  <rect x="151" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 165ms;" />
+  <rect x="172" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 179ms;" />
+  <rect x="193" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 193ms;" />
+  <rect x="214" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 207ms;" />
+  <rect x="235" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 221ms;" />
+  <rect x="256" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 234ms;" />
+  <rect x="277" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 248ms;" />
+  <rect x="298" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 262ms;" />
+  <rect x="319" y="219" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 276ms;" />
+  <rect x="340" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 290ms;" />
+  <rect x="361" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 304ms;" />
+  <rect x="382" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 318ms;" />
+  <rect x="403" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 332ms;" />
+  <rect x="424" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 345ms;" />
+  <rect x="445" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 359ms;" />
+  <rect x="466" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 373ms;" />
+  <rect x="487" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 387ms;" />
+  <rect x="508" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 401ms;" />
+  <rect x="529" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 415ms;" />
+  <rect x="550" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 429ms;" />
+  <rect x="571" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 442ms;" />
+  <rect x="592" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 456ms;" />
+  <rect x="613" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 470ms;" />
+  <rect x="634" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 484ms;" />
+  <rect x="655" y="219" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 498ms;" />
+  <rect x="676" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 512ms;" />
+  <rect x="697" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 526ms;" />
+  <rect x="718" y="219" width="17" height="17" rx="3" fill="#A61820" class="pv-sk-dark-cal-px" style="animation-delay: 540ms;" />
+  <rect x="739" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 553ms;" />
+  <rect x="760" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 567ms;" />
+  <rect x="781" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 581ms;" />
+  <rect x="802" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 595ms;" />
+  <rect x="823" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 609ms;" />
+  <rect x="844" y="219" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 623ms;" />
+  <rect x="865" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 637ms;" />
+  <rect x="886" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 650ms;" />
+  <rect x="907" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 664ms;" />
+  <rect x="928" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 678ms;" />
+  <rect x="949" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 692ms;" />
+  <rect x="970" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 706ms;" />
+  <rect x="991" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 720ms;" />
+  <rect x="1012" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 734ms;" />
+  <rect x="1033" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 748ms;" />
+  <rect x="1054" y="219" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 761ms;" />
+  <rect x="1075" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 775ms;" />
+  <rect x="1096" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 789ms;" />
+  <rect x="1117" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 803ms;" />
+  <rect x="1138" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 817ms;" />
+  <rect x="1159" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 831ms;" />
+  <rect x="1180" y="219" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 845ms;" />
+  <rect x="88" y="240" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 127ms;" />
+  <rect x="109" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 141ms;" />
+  <rect x="130" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 155ms;" />
+  <rect x="151" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 169ms;" />
+  <rect x="172" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 182ms;" />
+  <rect x="193" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 196ms;" />
+  <rect x="214" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 210ms;" />
+  <rect x="235" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 224ms;" />
+  <rect x="256" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 238ms;" />
+  <rect x="277" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 252ms;" />
+  <rect x="298" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 266ms;" />
+  <rect x="319" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 279ms;" />
+  <rect x="340" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 293ms;" />
+  <rect x="361" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 307ms;" />
+  <rect x="382" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 321ms;" />
+  <rect x="403" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 335ms;" />
+  <rect x="424" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 349ms;" />
+  <rect x="445" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 363ms;" />
+  <rect x="466" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 377ms;" />
+  <rect x="487" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 390ms;" />
+  <rect x="508" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 404ms;" />
+  <rect x="529" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 418ms;" />
+  <rect x="550" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 432ms;" />
+  <rect x="571" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 446ms;" />
+  <rect x="592" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 460ms;" />
+  <rect x="613" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 474ms;" />
+  <rect x="634" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 488ms;" />
+  <rect x="655" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 501ms;" />
+  <rect x="676" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 515ms;" />
+  <rect x="697" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 529ms;" />
+  <rect x="718" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 543ms;" />
+  <rect x="739" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 557ms;" />
+  <rect x="760" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 571ms;" />
+  <rect x="781" y="240" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 585ms;" />
+  <rect x="802" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 598ms;" />
+  <rect x="823" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 612ms;" />
+  <rect x="844" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 626ms;" />
+  <rect x="865" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 640ms;" />
+  <rect x="886" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 654ms;" />
+  <rect x="907" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 668ms;" />
+  <rect x="928" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 682ms;" />
+  <rect x="949" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 696ms;" />
+  <rect x="970" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 709ms;" />
+  <rect x="991" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 723ms;" />
+  <rect x="1012" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 737ms;" />
+  <rect x="1033" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 751ms;" />
+  <rect x="1054" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 765ms;" />
+  <rect x="1075" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 779ms;" />
+  <rect x="1096" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 793ms;" />
+  <rect x="1117" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 807ms;" />
+  <rect x="1138" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 820ms;" />
+  <rect x="1159" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 834ms;" />
+  <rect x="1180" y="240" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 848ms;" />
+  <rect x="88" y="261" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 130ms;" />
+  <rect x="109" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 144ms;" />
+  <rect x="130" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 158ms;" />
+  <rect x="151" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 172ms;" />
+  <rect x="172" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 186ms;" />
+  <rect x="193" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 200ms;" />
+  <rect x="214" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 214ms;" />
+  <rect x="235" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 227ms;" />
+  <rect x="256" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 241ms;" />
+  <rect x="277" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 255ms;" />
+  <rect x="298" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 269ms;" />
+  <rect x="319" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 283ms;" />
+  <rect x="340" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 297ms;" />
+  <rect x="361" y="261" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 311ms;" />
+  <rect x="382" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 325ms;" />
+  <rect x="403" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 338ms;" />
+  <rect x="424" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 352ms;" />
+  <rect x="445" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 366ms;" />
+  <rect x="466" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 380ms;" />
+  <rect x="487" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 394ms;" />
+  <rect x="508" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 408ms;" />
+  <rect x="529" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 422ms;" />
+  <rect x="550" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 436ms;" />
+  <rect x="571" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 449ms;" />
+  <rect x="592" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 463ms;" />
+  <rect x="613" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 477ms;" />
+  <rect x="634" y="261" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 491ms;" />
+  <rect x="655" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 505ms;" />
+  <rect x="676" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 519ms;" />
+  <rect x="697" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 533ms;" />
+  <rect x="718" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 546ms;" />
+  <rect x="739" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 560ms;" />
+  <rect x="760" y="261" width="17" height="17" rx="3" fill="#A61820" class="pv-sk-dark-cal-px" style="animation-delay: 574ms;" />
+  <rect x="781" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 588ms;" />
+  <rect x="802" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 602ms;" />
+  <rect x="823" y="261" width="17" height="17" rx="3" fill="#A61820" class="pv-sk-dark-cal-px" style="animation-delay: 616ms;" />
+  <rect x="844" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 630ms;" />
+  <rect x="865" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 644ms;" />
+  <rect x="886" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 657ms;" />
+  <rect x="907" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 671ms;" />
+  <rect x="928" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 685ms;" />
+  <rect x="949" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 699ms;" />
+  <rect x="970" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 713ms;" />
+  <rect x="991" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 727ms;" />
+  <rect x="1012" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 741ms;" />
+  <rect x="1033" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 755ms;" />
+  <rect x="1054" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 768ms;" />
+  <rect x="1075" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 782ms;" />
+  <rect x="1096" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 796ms;" />
+  <rect x="1117" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 810ms;" />
+  <rect x="1138" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 824ms;" />
+  <rect x="1159" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 838ms;" />
+  <rect x="1180" y="261" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 852ms;" />
+  <rect x="88" y="282" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 134ms;" />
+  <rect x="109" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 148ms;" />
+  <rect x="130" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 162ms;" />
+  <rect x="151" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 175ms;" />
+  <rect x="172" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 189ms;" />
+  <rect x="193" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 203ms;" />
+  <rect x="214" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 217ms;" />
+  <rect x="235" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 231ms;" />
+  <rect x="256" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 245ms;" />
+  <rect x="277" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 259ms;" />
+  <rect x="298" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 273ms;" />
+  <rect x="319" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 286ms;" />
+  <rect x="340" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 300ms;" />
+  <rect x="361" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 314ms;" />
+  <rect x="382" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 328ms;" />
+  <rect x="403" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 342ms;" />
+  <rect x="424" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 356ms;" />
+  <rect x="445" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 370ms;" />
+  <rect x="466" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 384ms;" />
+  <rect x="487" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 397ms;" />
+  <rect x="508" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 411ms;" />
+  <rect x="529" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 425ms;" />
+  <rect x="550" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 439ms;" />
+  <rect x="571" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 453ms;" />
+  <rect x="592" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 467ms;" />
+  <rect x="613" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 481ms;" />
+  <rect x="634" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 494ms;" />
+  <rect x="655" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 508ms;" />
+  <rect x="676" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 522ms;" />
+  <rect x="697" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 536ms;" />
+  <rect x="718" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 550ms;" />
+  <rect x="739" y="282" width="17" height="17" rx="3" fill="#A61820" class="pv-sk-dark-cal-px" style="animation-delay: 564ms;" />
+  <rect x="760" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 578ms;" />
+  <rect x="781" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 592ms;" />
+  <rect x="802" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 605ms;" />
+  <rect x="823" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 619ms;" />
+  <rect x="844" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 633ms;" />
+  <rect x="865" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 647ms;" />
+  <rect x="886" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 661ms;" />
+  <rect x="907" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 675ms;" />
+  <rect x="928" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 689ms;" />
+  <rect x="949" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 703ms;" />
+  <rect x="970" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 716ms;" />
+  <rect x="991" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 730ms;" />
+  <rect x="1012" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 744ms;" />
+  <rect x="1033" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 758ms;" />
+  <rect x="1054" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 772ms;" />
+  <rect x="1075" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 786ms;" />
+  <rect x="1096" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 800ms;" />
+  <rect x="1117" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 813ms;" />
+  <rect x="1138" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 827ms;" />
+  <rect x="1159" y="282" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 841ms;" />
+  <rect x="1180" y="282" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 855ms;" />
+  <rect x="88" y="303" width="17" height="17" rx="3" fill="#241214" fill-opacity="0.3" class="pv-sk-dark-cal-px" style="animation-delay: 137ms;" />
+  <rect x="109" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 151ms;" />
+  <rect x="130" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 165ms;" />
+  <rect x="151" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 179ms;" />
+  <rect x="172" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 193ms;" />
+  <rect x="193" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 207ms;" />
+  <rect x="214" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 221ms;" />
+  <rect x="235" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 234ms;" />
+  <rect x="256" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 248ms;" />
+  <rect x="277" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 262ms;" />
+  <rect x="298" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 276ms;" />
+  <rect x="319" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 290ms;" />
+  <rect x="340" y="303" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 304ms;" />
+  <rect x="361" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 318ms;" />
+  <rect x="382" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 332ms;" />
+  <rect x="403" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 345ms;" />
+  <rect x="424" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 359ms;" />
+  <rect x="445" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 373ms;" />
+  <rect x="466" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 387ms;" />
+  <rect x="487" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 401ms;" />
+  <rect x="508" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 415ms;" />
+  <rect x="529" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 429ms;" />
+  <rect x="550" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 442ms;" />
+  <rect x="571" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 456ms;" />
+  <rect x="592" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 470ms;" />
+  <rect x="613" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 484ms;" />
+  <rect x="634" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 498ms;" />
+  <rect x="655" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 512ms;" />
+  <rect x="676" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 526ms;" />
+  <rect x="697" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 540ms;" />
+  <rect x="718" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 553ms;" />
+  <rect x="739" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 567ms;" />
+  <rect x="760" y="303" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 581ms;" />
+  <rect x="781" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 595ms;" />
+  <rect x="802" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 609ms;" />
+  <rect x="823" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 623ms;" />
+  <rect x="844" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 637ms;" />
+  <rect x="865" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 650ms;" />
+  <rect x="886" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 664ms;" />
+  <rect x="907" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 678ms;" />
+  <rect x="928" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 692ms;" />
+  <rect x="949" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 706ms;" />
+  <rect x="970" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 720ms;" />
+  <rect x="991" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 734ms;" />
+  <rect x="1012" y="303" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 748ms;" />
+  <rect x="1033" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 761ms;" />
+  <rect x="1054" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 775ms;" />
+  <rect x="1075" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 789ms;" />
+  <rect x="1096" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 803ms;" />
+  <rect x="1117" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 817ms;" />
+  <rect x="1138" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 831ms;" />
+  <rect x="1159" y="303" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 845ms;" />
+  <rect x="1180" y="303" width="17" height="17" rx="3" fill="#FF5A5F" class="pv-sk-dark-cal-px" style="animation-delay: 859ms;" />
+  <rect x="88" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 141ms;" />
+  <rect x="109" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 155ms;" />
+  <rect x="130" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 169ms;" />
+  <rect x="151" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 182ms;" />
+  <rect x="172" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 196ms;" />
+  <rect x="193" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 210ms;" />
+  <rect x="214" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 224ms;" />
+  <rect x="235" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 238ms;" />
+  <rect x="256" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 252ms;" />
+  <rect x="277" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 266ms;" />
+  <rect x="298" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 279ms;" />
+  <rect x="319" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 293ms;" />
+  <rect x="340" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 307ms;" />
+  <rect x="361" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 321ms;" />
+  <rect x="382" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 335ms;" />
+  <rect x="403" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 349ms;" />
+  <rect x="424" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 363ms;" />
+  <rect x="445" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 377ms;" />
+  <rect x="466" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 390ms;" />
+  <rect x="487" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 404ms;" />
+  <rect x="508" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 418ms;" />
+  <rect x="529" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 432ms;" />
+  <rect x="550" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 446ms;" />
+  <rect x="571" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 460ms;" />
+  <rect x="592" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 474ms;" />
+  <rect x="613" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 488ms;" />
+  <rect x="634" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 501ms;" />
+  <rect x="655" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 515ms;" />
+  <rect x="676" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 529ms;" />
+  <rect x="697" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 543ms;" />
+  <rect x="718" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 557ms;" />
+  <rect x="739" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 571ms;" />
+  <rect x="760" y="324" width="17" height="17" rx="3" fill="#58141A" class="pv-sk-dark-cal-px" style="animation-delay: 585ms;" />
+  <rect x="781" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 598ms;" />
+  <rect x="802" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 612ms;" />
+  <rect x="823" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 626ms;" />
+  <rect x="844" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 640ms;" />
+  <rect x="865" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 654ms;" />
+  <rect x="886" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 668ms;" />
+  <rect x="907" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 682ms;" />
+  <rect x="928" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 696ms;" />
+  <rect x="949" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 709ms;" />
+  <rect x="970" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 723ms;" />
+  <rect x="991" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 737ms;" />
+  <rect x="1012" y="324" width="17" height="17" rx="3" fill="#FF5A5F" class="pv-sk-dark-cal-px" style="animation-delay: 751ms;" />
+  <rect x="1033" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 765ms;" />
+  <rect x="1054" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 779ms;" />
+  <rect x="1075" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 793ms;" />
+  <rect x="1096" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 807ms;" />
+  <rect x="1117" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 820ms;" />
+  <rect x="1138" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 834ms;" />
+  <rect x="1159" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 848ms;" />
+  <rect x="1180" y="324" width="17" height="17" rx="3" fill="#241214" class="pv-sk-dark-cal-px" style="animation-delay: 862ms;" />
 </g>
 <g id="dark-streak-highlight">
   <rect class="pv-sk-dark-hl" x="759" y="302" width="19" height="19" rx="3" fill="none" stroke="#FBF3EC" stroke-width="1.5" />
   <rect class="pv-sk-dark-hl" x="759" y="323" width="19" height="19" rx="3" fill="none" stroke="#FBF3EC" stroke-width="1.5" />
   <rect class="pv-sk-dark-hl" x="780" y="197" width="19" height="19" rx="3" fill="none" stroke="#FBF3EC" stroke-width="1.5" />
-</g>
-<g clip-path="url(#pv-sk-dark-sweep-clip)">
-  <rect class="pv-sk-dark-sweep" x="88" y="194" width="140" height="151" fill="url(#pv-sk-dark-sweep-grad)" />
 </g>
 <text x="28" y="392" fill="#A98F8B" font-size="10" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="start">SEMANTICS: UTC calendar days; current streak includes today if &gt;0, or ends yesterday if today is 0.</text>
 <text x="1136" y="392" fill="#A98F8B" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">LESS</text>
@@ -499,4 +494,7 @@
   <rect x="1206" y="382" width="11" height="11" rx="2" fill="#FF5A5F" class="pv-sk-dark-leg-px" style="animation-delay: 200ms;" />
 </g>
 <text x="1252" y="392" fill="#A98F8B" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="end">MORE</text>
+<g clip-path="url(#pv-sk-dark-shine-clip)" pointer-events="none">
+  <rect class="pv-sk-dark-shine-bar" x="0" y="-20" width="282" height="460" fill="url(#pv-sk-dark-shine-grad)" />
+</g>
 </svg>

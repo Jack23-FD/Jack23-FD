@@ -75,6 +75,60 @@ export function svgCardFrame({
 }
 
 /**
+ * Reusable diagonal glass-shine overlay clipped to the card frame.
+ */
+export function svgGlassShine({
+  scopeId = 'pv-shine',
+  width,
+  height,
+  rx = 16,
+  durationMs = 6500,
+  delayMs = 1800,
+  opacity = 0.16
+}) {
+  const clipId = `${scopeId}-clip`;
+  const gradId = `${scopeId}-grad`;
+  const cls = `${scopeId}-bar`;
+  const bandW = Math.round(width * 0.22);
+  const startX = -bandW - height;
+  const endX = width + height;
+
+  const defs = `
+    <clipPath id="${clipId}">
+      <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="${rx}" />
+    </clipPath>
+    <linearGradient id="${gradId}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="${opacity}" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  `;
+
+  const css = `
+.${cls} {
+  animation: ${cls}-kf ${durationMs}ms ease-in-out ${delayMs}ms infinite;
+}
+@keyframes ${cls}-kf {
+  0%, 15% { transform: translateX(${startX}px) skewX(-20deg); opacity: 0; }
+  25% { opacity: 1; }
+  52% { transform: translateX(${endX}px) skewX(-20deg); opacity: 1; }
+  56%, 100% { transform: translateX(${endX}px) skewX(-20deg); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .${cls} { display: none !important; animation: none !important; }
+}
+`.trim();
+
+  const svg = [
+    `<g clip-path="url(#${clipId})" pointer-events="none">`,
+    `  <rect class="${cls}" x="0" y="-20" width="${bandW}" height="${height + 40}" fill="url(#${gradId})" />`,
+    `</g>`
+  ].join('\n');
+
+  return { defs, css, svg };
+}
+
+/**
  * Builds a complete, accessible, optimized SVG document.
  */
 export function buildSvgDocument({

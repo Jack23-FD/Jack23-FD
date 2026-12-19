@@ -313,33 +313,44 @@ ${buildReducedMotionRule(scopeClass)}
 }
 
 /**
- * 6. pixelBuild() - Full build -> hold -> clear -> rebuild lifecycle.
+ * 6. pixelBuild() - Build animation; supports 'loop' (build->hold->clear->rebuild) or 'once' (build & stay).
  */
 export function pixelBuild(grid, {
   scopeId = 'pv-build',
   duration = 6000,
   delay = 0,
   delayStep = 24,
-  direction = 'ttb'
+  direction = 'ttb',
+  lifecycle = 'loop'
 } = {}) {
   const delays = computeNormalizedDelays(grid, { direction, delay, delayStep });
   const keyframeName = `${scopeId}-kf`;
   const scopeClass = `${scopeId}-px`;
+  const isOnce = lifecycle === 'once';
+  const iteration = isOnce ? '1' : 'infinite';
+
+  const keyframes = isOnce
+    ? `@keyframes ${keyframeName} {
+  0% { opacity: 0; transform: scale(0.3); }
+  75% { opacity: 1; transform: scale(1.04); }
+  100% { opacity: 1; transform: scale(1); }
+}`
+    : `@keyframes ${keyframeName} {
+  0% { opacity: 0; transform: scale(0.2); }
+  18% { opacity: 1; transform: scale(1); }
+  68% { opacity: 1; transform: scale(1); }
+  84% { opacity: 0; transform: scale(0.2); }
+  100% { opacity: 0; transform: scale(0.2); }
+}`;
 
   const css = `
 .${scopeClass} {
   transform-box: fill-box;
   transform-origin: center;
   opacity: 1;
-  animation: ${keyframeName} ${duration}ms cubic-bezier(0.25, 1, 0.5, 1) infinite both;
+  animation: ${keyframeName} ${duration}ms cubic-bezier(0.25, 1, 0.5, 1) ${iteration} both;
 }
-@keyframes ${keyframeName} {
-  0% { opacity: 0; transform: scale(0.2); }
-  18% { opacity: 1; transform: scale(1); }
-  68% { opacity: 1; transform: scale(1); }
-  84% { opacity: 0; transform: scale(0.2); }
-  100% { opacity: 0; transform: scale(0.2); }
-}
+${keyframes}
 ${buildReducedMotionRule(scopeClass)}
 `.trim();
 

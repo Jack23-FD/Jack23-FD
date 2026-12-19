@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import { createPixelGrid, renderPixelGrid } from '../engine/pixel-grid.mjs';
 import { pixelBuild, pixelReveal, pixelWave } from '../engine/pixel-animation.mjs';
 import { getThemePalette } from '../engine/pixel-colors.mjs';
-import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgText } from '../engine/svg-builder.mjs';
+import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgGlassShine, svgText } from '../engine/svg-builder.mjs';
 
 /**
  * Generates a stable 7-character hex hash from milestone content.
@@ -56,11 +56,11 @@ export async function generateAboutCard(config, themeName = 'dark') {
   });
   const particleAnim = pixelReveal(particleGrid, {
     scopeId: `pv-abt-${themeName}-particles`,
-    duration: cycleMs,
+    duration: 900,
     delay: 0,
-    delayStep: 14,
+    delayStep: 12,
     direction: 'ltr',
-    lifecycle: 'loop'
+    lifecycle: 'once'
   });
 
   // 2. Pixel-based vertical Git branch line (top to bottom)
@@ -84,10 +84,11 @@ export async function generateAboutCard(config, themeName = 'dark') {
   });
   const branchBuildAnim = pixelBuild(branchGrid, {
     scopeId: `pv-abt-${themeName}-branch`,
-    duration: cycleMs,
-    delay: 250,
-    delayStep: 20,
-    direction: 'ttb'
+    duration: 900,
+    delay: 150,
+    delayStep: 14,
+    direction: 'ttb',
+    lifecycle: 'once'
   });
 
   // Subtle branch wave overlay (Animation 7)
@@ -165,10 +166,11 @@ export async function generateAboutCard(config, themeName = 'dark') {
     });
     const markerAnim = pixelBuild(markerGrid, {
       scopeId: `pv-abt-${themeName}-mk-${idx}`,
-      duration: cycleMs,
+      duration: 600,
       delay: rowDelay,
-      delayStep: 35,
-      direction: 'center-out'
+      delayStep: 25,
+      direction: 'center-out',
+      lifecycle: 'once'
     });
     cssBlocks.push(markerAnim.css);
 
@@ -185,27 +187,26 @@ export async function generateAboutCard(config, themeName = 'dark') {
     });
     const connAnim = pixelBuild(connGrid, {
       scopeId: `pv-abt-${themeName}-cn-${idx}`,
-      duration: cycleMs,
-      delay: rowDelay + 80,
-      delayStep: 25,
-      direction: 'ltr'
+      duration: 500,
+      delay: rowDelay + 60,
+      delayStep: 20,
+      direction: 'ltr',
+      lifecycle: 'once'
     });
     cssBlocks.push(connAnim.css);
 
-    // Row text reveal class
+    // Row text reveal class (once on initial load)
     const rowClass = `pv-abt-${themeName}-row-${idx}`;
-    const startPct = Math.min(48, Math.round(((rowDelay + 140) / cycleMs) * 100));
-    const endPct = Math.min(58, startPct + 7);
+    const textDelayMs = rowDelay + 120;
 
     cssBlocks.push(`
 .${rowClass} {
   opacity: 1;
-  animation: ${rowClass}-kf ${cycleMs}ms ease-out infinite both;
+  animation: ${rowClass}-kf 550ms ease-out ${textDelayMs}ms 1 both;
 }
 @keyframes ${rowClass}-kf {
-  0%, ${startPct}% { opacity: 0; transform: translateX(-8px); }
-  ${endPct}%, 82% { opacity: 1; transform: translateX(0); }
-  92%, 100% { opacity: 0; transform: translateX(4px); }
+  0% { opacity: 0; transform: translateX(-8px); }
+  100% { opacity: 1; transform: translateX(0); }
 }
 @media (prefers-reduced-motion: reduce) {
   .${rowClass} { animation: none !important; opacity: 1 !important; transform: none !important; }
@@ -309,6 +310,17 @@ export async function generateAboutCard(config, themeName = 'dark') {
 }
 `.trim());
 
+  const shine = svgGlassShine({
+    scopeId: `pv-abt-${themeName}-shine`,
+    width,
+    height,
+    rx: 16,
+    durationMs: 6500,
+    delayMs: 2200,
+    opacity: themeName === 'light' ? 0.28 : 0.14
+  });
+  cssBlocks.push(shine.css);
+
   const defs = `
     <filter id="${glowFilterId}" x="-35%" y="-35%" width="170%" height="170%">
       <feGaussianBlur stdDeviation="2.0" result="blur" />
@@ -317,6 +329,7 @@ export async function generateAboutCard(config, themeName = 'dark') {
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
+    ${shine.defs}
   `;
 
   const body = [
@@ -363,7 +376,8 @@ export async function generateAboutCard(config, themeName = 'dark') {
     }),
     `</g>`,
     // Milestone commit rows
-    ...rowBlocks
+    ...rowBlocks,
+    shine.svg
   ];
 
   const svg = buildSvgDocument({

@@ -1,7 +1,7 @@
 import { createPixelGrid, renderPixelGrid } from '../engine/pixel-grid.mjs';
 import { pixelBuild, pixelPulse, pixelReveal } from '../engine/pixel-animation.mjs';
 import { getThemePalette } from '../engine/pixel-colors.mjs';
-import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgText } from '../engine/svg-builder.mjs';
+import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgGlassShine, svgText } from '../engine/svg-builder.mjs';
 import { tryLoadGitHubData } from '../analytics/analytics-utils.mjs';
 import { computeStatisticsMetrics } from '../analytics/statistics-engine.mjs';
 
@@ -111,36 +111,18 @@ export async function generateStatsCard(config, themeName = 'dark', { githubData
     const towerHeight = towerRows * pxSize + (towerRows - 1) * pxGap; // 177px
     const towerTopY = baseBottomY - towerHeight;
 
-    // Subtle light wave across towers
-    const sweepClass = `pv-st-${themeName}-sweep`;
-    const sweepGradId = `pv-st-${themeName}-sweep-grad`;
-    const sweepClipId = `pv-st-${themeName}-sweep-clip`;
+    const shine = svgGlassShine({
+      scopeId: `pv-st-${themeName}-shine`,
+      width,
+      height,
+      rx: 16,
+      durationMs: 6500,
+      delayMs: 1800,
+      opacity: themeName === 'light' ? 0.28 : 0.14
+    });
+    cssBlocks.push(shine.css);
 
-    cssBlocks.push(`
-.${sweepClass} {
-  animation: ${sweepClass}-kf ${cycleMs}ms ease-in-out infinite;
-}
-@keyframes ${sweepClass}-kf {
-  0%, 35% { transform: translateX(-120px); opacity: 0; }
-  42% { opacity: 0.75; }
-  58% { transform: translateX(${width + 80}px); opacity: 0.75; }
-  64%, 100% { transform: translateX(${width + 80}px); opacity: 0; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .${sweepClass} { display: none !important; animation: none !important; }
-}
-`.trim());
-
-    const defs = `
-      <clipPath id="${sweepClipId}">
-        <rect x="24" y="${towerTopY - 10}" width="${width - 48}" height="${towerHeight + 20}" rx="6" />
-      </clipPath>
-      <linearGradient id="${sweepGradId}" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="${theme.accent}" stop-opacity="0" />
-        <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.35" />
-        <stop offset="100%" stop-color="${theme.accent}" stop-opacity="0" />
-      </linearGradient>
-    `;
+    const defs = shine.defs;
 
     stats.metrics.forEach((metric, idx) => {
       const tx = startX + idx * colSpacing;
@@ -173,24 +155,25 @@ export async function generateStatsCard(config, themeName = 'dark', { githubData
 
       const towerAnim = pixelBuild(towerGrid, {
         scopeId: `pv-st-${themeName}-tw-${idx}`,
-        duration: cycleMs,
-        delay: 200 + idx * 180,
-        delayStep: 35,
-        direction: 'btt'
+        duration: 850,
+        delay: 140 + idx * 130,
+        delayStep: 25,
+        direction: 'btt',
+        lifecycle: 'once'
       });
       cssBlocks.push(towerAnim.css);
 
-      // Value label reveal
+      // Value label reveal (once on initial load)
       const valClass = `pv-st-${themeName}-val-${idx}`;
+      const valDelayMs = 450 + idx * 130;
       cssBlocks.push(`
 .${valClass} {
   opacity: 1;
-  animation: ${valClass}-kf ${cycleMs}ms ease-out infinite both;
+  animation: ${valClass}-kf 550ms ease-out ${valDelayMs}ms 1 both;
 }
 @keyframes ${valClass}-kf {
-  0%, ${10 + idx * 3}% { opacity: 0; transform: translateY(6px); }
-  ${20 + idx * 3}%, 82% { opacity: 1; transform: translateY(0); }
-  92%, 100% { opacity: 0; transform: translateY(4px); }
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0); }
 }
 @media (prefers-reduced-motion: reduce) {
   .${valClass} { animation: none !important; opacity: 1 !important; transform: none !important; }
@@ -249,9 +232,6 @@ export async function generateStatsCard(config, themeName = 'dark', { githubData
     cssBlocks.push(pulseAnim.css);
 
     body.push(
-      `<g clip-path="url(#${sweepClipId})">`,
-      `  <rect class="${sweepClass}" x="0" y="${towerTopY - 12}" width="110" height="${towerHeight + 24}" fill="url(#${sweepGradId})" />`,
-      `</g>`,
       renderPixelGrid(pulseBar, {
         groupId: `${themeName}-stats-pulse`,
         pixelAttributes: (px) => pulseAnim.getPixelAttributes(px)
@@ -264,7 +244,8 @@ export async function generateStatsCard(config, themeName = 'dark', { githubData
         fontSize: 10,
         fontWeight: 600,
         anchor: 'end'
-      })
+      }),
+      shine.svg
     );
 
     const svg = buildSvgDocument({

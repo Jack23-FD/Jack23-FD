@@ -1,7 +1,7 @@
 import { createPixelGrid, renderPixelGrid } from '../engine/pixel-grid.mjs';
 import { pixelBuild, pixelPulse, pixelReveal } from '../engine/pixel-animation.mjs';
 import { getThemePalette } from '../engine/pixel-colors.mjs';
-import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgText } from '../engine/svg-builder.mjs';
+import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgGlassShine, svgText } from '../engine/svg-builder.mjs';
 import { formatMetricValue, tryLoadGitHubData } from '../analytics/analytics-utils.mjs';
 import { buildContributionCalendarMatrix } from '../analytics/contribution-engine.mjs';
 import { extractStreakSummary } from '../analytics/streak-engine.mjs';
@@ -211,10 +211,11 @@ export async function generateStreakCard(config, themeName = 'dark', { githubDat
 
   const calAnim = pixelBuild(calGrid, {
     scopeId: `pv-sk-${themeName}-cal`,
-    duration: cycleMs,
-    delay: 150,
-    delayStep: 20,
-    direction: 'ltr'
+    duration: 950,
+    delay: 120,
+    delayStep: 14,
+    direction: 'ltr',
+    lifecycle: 'once'
   });
   cssBlocks.push(calAnim.css);
 
@@ -244,36 +245,19 @@ export async function generateStreakCard(config, themeName = 'dark', { githubDat
     streakOverlaySvg = `<g id="${themeName}-streak-highlight">\n${rects.join('\n')}\n</g>`;
   }
 
-  // Horizontal light sweep across calendar
-  const sweepClass = `pv-sk-${themeName}-sweep`;
-  const sweepClipId = `pv-sk-${themeName}-sweep-clip`;
-  const sweepGradId = `pv-sk-${themeName}-sweep-grad`;
+  // Card-wide glass shine sweep
+  const shine = svgGlassShine({
+    scopeId: `pv-sk-${themeName}-shine`,
+    width,
+    height,
+    rx: 16,
+    durationMs: 6500,
+    delayMs: 1800,
+    opacity: themeName === 'light' ? 0.28 : 0.14
+  });
+  cssBlocks.push(shine.css);
 
-  cssBlocks.push(`
-.${sweepClass} {
-  animation: ${sweepClass}-kf ${cycleMs}ms ease-in-out infinite;
-}
-@keyframes ${sweepClass}-kf {
-  0%, 34% { transform: translateX(-160px); opacity: 0; }
-  40% { opacity: 0.7; }
-  58% { transform: translateX(${calWidth + 120}px); opacity: 0.7; }
-  64%, 100% { transform: translateX(${calWidth + 120}px); opacity: 0; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .${sweepClass} { display: none !important; animation: none !important; }
-}
-`.trim());
-
-  const defs = `
-    <clipPath id="${sweepClipId}">
-      <rect x="${calX}" y="${calY}" width="${calWidth}" height="${calHeight}" rx="4" />
-    </clipPath>
-    <linearGradient id="${sweepGradId}" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${theme.accent}" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.4" />
-      <stop offset="100%" stop-color="${theme.accent}" stop-opacity="0" />
-    </linearGradient>
-  `;
+  const defs = shine.defs;
 
   // Weekday labels (Mon, Wed, Fri)
   const weekdayLabels = [
@@ -326,9 +310,6 @@ export async function generateStreakCard(config, themeName = 'dark', { githubDat
       pixelAttributes: (px) => calAnim.getPixelAttributes(px)
     }),
     streakOverlaySvg,
-    `<g clip-path="url(#${sweepClipId})">`,
-    `  <rect class="${sweepClass}" x="${calX}" y="${calY - 4}" width="140" height="${calHeight + 8}" fill="url(#${sweepGradId})" />`,
-    `</g>`,
     svgText({
       x: 28,
       y: 392,
@@ -358,7 +339,8 @@ export async function generateStreakCard(config, themeName = 'dark', { githubDat
       fontSize: 10,
       fontWeight: 600,
       anchor: 'end'
-    })
+    }),
+    shine.svg
   );
 
   const svg = buildSvgDocument({

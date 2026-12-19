@@ -3,7 +3,7 @@ import { processAvatarToPixelGrid } from '../engine/pixel-image.mjs';
 import { createPixelTextGrid } from '../engine/pixel-text.mjs';
 import { pixelBuild, pixelPulse, pixelReveal } from '../engine/pixel-animation.mjs';
 import { getThemePalette } from '../engine/pixel-colors.mjs';
-import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgText } from '../engine/svg-builder.mjs';
+import { buildSvgDocument, escapeXml, svgBadge, svgCardFrame, svgGlassShine, svgText } from '../engine/svg-builder.mjs';
 
 function deterministicNoise(r, c, seed = 99) {
   let h = (r * 374761393 + c * 668265263 + seed * 1442695041) | 0;
@@ -50,11 +50,11 @@ export async function generateHeaderCard(config, themeName = 'dark') {
   });
   const bgAnim = pixelReveal(bgGrid, {
     scopeId: `pv-hdr-${themeName}-bg`,
-    duration: cycleMs,
+    duration: 900,
     delay: 0,
-    delayStep: 18,
+    delayStep: 14,
     direction: 'ltr',
-    lifecycle: 'loop'
+    lifecycle: 'once'
   });
 
   // 2. Left Section: 160x160 Portrait Pixel Grid with subtle glow
@@ -82,10 +82,11 @@ export async function generateHeaderCard(config, themeName = 'dark') {
 
   const avatarAnim = pixelBuild(avatarGrid, {
     scopeId: `pv-hdr-${themeName}-avatar`,
-    duration: cycleMs,
-    delay: 150,
-    delayStep: 10,
-    direction: 'center-out'
+    duration: 1100,
+    delay: 120,
+    delayStep: 6,
+    direction: 'center-out',
+    lifecycle: 'once'
   });
 
   // 3. Right Section: Contribution backdrop + JAWAHAR 5x7 pixel typography
@@ -127,19 +128,21 @@ export async function generateHeaderCard(config, themeName = 'dark') {
   });
   const contribAnim = pixelBuild(contribGrid, {
     scopeId: `pv-hdr-${themeName}-contrib`,
-    duration: cycleMs,
-    delay: 250,
-    delayStep: 18,
-    direction: 'ltr'
+    duration: 900,
+    delay: 180,
+    delayStep: 14,
+    direction: 'ltr',
+    lifecycle: 'once'
   });
 
   // Illuminated JAWAHAR pixels (Animation 3 foreground: left-to-right illumination)
   const nameAnim = pixelBuild(nameGrid, {
     scopeId: `pv-hdr-${themeName}-name`,
-    duration: cycleMs,
-    delay: 900,
-    delayStep: 32,
-    direction: 'ltr'
+    duration: 900,
+    delay: 600,
+    delayStep: 20,
+    direction: 'ltr',
+    lifecycle: 'once'
   });
 
   // 4. Small decorative pulsing pixel grid in bottom-right (Animation 6)
@@ -184,33 +187,29 @@ export async function generateHeaderCard(config, themeName = 'dark') {
     fontSize: 12
   });
 
-  const sweepClipId = `pv-hdr-${themeName}-sweep-clip`;
-  const sweepGradId = `pv-hdr-${themeName}-sweep-grad`;
   const glowFilterId = `pv-hdr-${themeName}-glow`;
-  const sweepClass = `pv-hdr-${themeName}-sweep`;
   const subtitleClass = `pv-hdr-${themeName}-sub`;
+  const shine = svgGlassShine({
+    scopeId: `pv-hdr-${themeName}-shine`,
+    width,
+    height,
+    rx: 16,
+    durationMs: 6500,
+    delayMs: 1800,
+    opacity: themeName === 'light' ? 0.28 : 0.14
+  });
 
   const customCss = `
-.${sweepClass} {
-  animation: ${sweepClass}-kf ${cycleMs}ms ease-in-out infinite;
-}
-@keyframes ${sweepClass}-kf {
-  0%, 26% { transform: translateX(-180px); opacity: 0; }
-  30% { opacity: 0.9; }
-  46% { transform: translateX(${nameGrid.width + 120}px); opacity: 0.9; }
-  50%, 100% { transform: translateX(${nameGrid.width + 120}px); opacity: 0; }
-}
 .${subtitleClass} {
   opacity: 1;
-  animation: ${subtitleClass}-kf ${cycleMs}ms ease-out infinite both;
+  animation: ${subtitleClass}-kf 700ms ease-out 750ms 1 both;
 }
 @keyframes ${subtitleClass}-kf {
-  0%, 20% { opacity: 0; transform: translateY(6px); }
-  28%, 82% { opacity: 1; transform: translateY(0); }
-  92%, 100% { opacity: 0; transform: translateY(4px); }
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0); }
 }
+${shine.css}
 @media (prefers-reduced-motion: reduce) {
-  .${sweepClass} { display: none !important; animation: none !important; }
   .${subtitleClass} { animation: none !important; opacity: 1 !important; transform: none !important; }
 }
 `.trim();
@@ -223,14 +222,7 @@ export async function generateHeaderCard(config, themeName = 'dark') {
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
-    <clipPath id="${sweepClipId}">
-      <rect x="${nameX}" y="${nameY}" width="${nameGrid.width}" height="${nameGrid.height}" rx="4" />
-    </clipPath>
-    <linearGradient id="${sweepGradId}" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${theme.accent}" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="${theme.accent}" stop-opacity="0" />
-    </linearGradient>
+    ${shine.defs}
   `;
 
   const body = [
@@ -262,10 +254,6 @@ export async function generateHeaderCard(config, themeName = 'dark') {
       omitEmpty: true,
       pixelAttributes: (px) => nameAnim.getPixelAttributes(px)
     }),
-    // Red light sweep clipped to name box
-    `<g clip-path="url(#${sweepClipId})">`,
-    `  <rect class="${sweepClass}" x="${nameX}" y="${nameY - 6}" width="140" height="${nameGrid.height + 12}" fill="url(#${sweepGradId})" />`,
-    `</g>`,
     // Subtitle block (Role, Location, Divider, Tagline, Handle)
     `<g class="${subtitleClass}">`,
     svgText({
@@ -303,7 +291,8 @@ export async function generateHeaderCard(config, themeName = 'dark') {
       groupId: `${themeName}-header-pulse`,
       omitEmpty: true,
       pixelAttributes: (px) => pulseAnim.getPixelAttributes(px)
-    })
+    }),
+    shine.svg
   ];
 
   const svg = buildSvgDocument({
